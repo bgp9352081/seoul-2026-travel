@@ -1,0 +1,1212 @@
+/* ============================================================
+ * 2026–2027 首爾四天三夜跨年旅遊手冊 — 完整資料模組
+ * 資料來源：Google Doc《2026-2027 首爾四天三夜跨年完整行程表》
+ * 注意：未確認實付金額的項目皆設為 0（待填實付），絕不編造個人花費
+ * ============================================================ */
+
+window.TRAVEL_DATA = {
+  TRIP_META: {
+    title: "首爾跨年旅遊手冊",
+    subtitle: "2026–2027 明洞聖誕燈飾、古宮晨遊、聖水漢南慢逛＆樂天跨年煙火",
+    destination: "韓國・首爾（Seoul, South Korea）",
+    startDate: "2026-12-31",
+    endDate: "2027-01-03",
+    dateRangeLabel: "2026/12/31（四）～ 2027/01/03（日）",
+    departureISO: "2026-12-31T11:05:00+08:00",
+    returnISO: "2027-01-03T15:55:00+08:00",
+    days: 4,
+    nights: 3,
+    adults: 2,
+    children: 0,
+    defaultTravelers: ["Kevin", "weiwen"],
+    sourceDocUrl: "https://docs.google.com/document/d/1YufqsFzvQHCJnwpeviSJIGdxeSaVJGqXjLmt7rAfl4A/edit",
+    coverImage: "assets/cover-seoul.jpg",
+    defaultRates: {
+      TWD: 1,
+      KRW: 0.0222,
+      USD: 32.5,
+      JPY: 0.215
+    },
+    flights: {
+      outbound: {
+        direction: "去程 OUTBOUND",
+        date: "2026/12/31（四）",
+        airline: "大韓航空",
+        code: "KE2022",
+        noteCode: "原韓亞 OZ712，合併後更名，時間航廈不變",
+        fromAirport: "桃園國際機場 T1",
+        fromCode: "TPE",
+        fromTime: "11:05",
+        toAirport: "仁川國際機場 T2",
+        toCode: "ICN",
+        toTime: "14:40",
+        duration: "2h 35m",
+        reminder: "票面顯示仁川機場 T2，起飛前 24 小時線上報到請再次確認航廈。",
+        links: [
+          { label: "仁川 T2 Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7TZN-XaQezUR0UAqfjDR5eU", type: "gmap" },
+          { label: "Naver Map", url: "https://map.naver.com/p/search/인천국제공항%20제2여객터미널", type: "nmap" }
+        ]
+      },
+      inbound: {
+        direction: "回程 INBOUND",
+        date: "2027/01/03（日）",
+        airline: "大韓航空",
+        code: "KE2027",
+        noteCode: "原韓亞 OZ713",
+        fromAirport: "仁川國際機場 T2",
+        fromCode: "ICN",
+        fromTime: "13:50",
+        toAirport: "桃園國際機場 T1",
+        toCode: "TPE",
+        toTime: "15:55",
+        duration: "3h 05m",
+        reminder: "最晚 11:30 抵達仁川 T2；託運退稅品務必先過退稅機／海關確認再交寄行李（退稅額逾 7.5 萬或單件逾 100 萬韓元必查驗）。",
+        links: [
+          { label: "AREX 官網訂票", url: "https://www.airportrailroad.com/ticket/rsv", type: "ticket" },
+          { label: "仁川 T2 Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7TZN-XaQezUR0UAqfjDR5eU", type: "gmap" }
+        ]
+      }
+    },
+    hotels: [
+      {
+        id: "hotel-unit-m",
+        name: "Unit M Hostel Myeongdong",
+        subtitle: "首爾明洞｜3 晚續住同一間旅宿（已確認）",
+        status: "已確認",
+        stayDates: "2026/12/31（四）～ 2027/01/03（日）· 共 3 晚",
+        address: "Unit M Hostel, 12 Myeongdong 3-gil, Jung-gu, Seoul",
+        addressFloor: "4F–5F, 12 Myeongdong 3-gil, Jung-gu, Seoul, South Korea",
+        checkIn: "15:00 – 24:00（行程預計 12/31 17:15 抵達入住）",
+        checkOut: "11:00 前（行程預計 01/03 08:30 退房）",
+        notes: [
+          "紙本入境卡請直接抄寫此英文地址（Unit M Hostel, 12 Myeongdong 3-gil, Jung-gu, Seoul）。",
+          "跨年夜明洞樂天 Young Plaza 周邊有大規模人車管制，出發前先於 Naver Map 記好回旅宿替代巷弄路線。",
+          "本次行程 3 晚皆續住同一間旅宿；若有臨時加訂第二間飯店，可點右上角「＋ 新增住宿」紀錄。"
+        ],
+        links: [
+          { label: "旅宿 Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJl5nBywGjfDURso6FxTdIcfY", type: "gmap" },
+          { label: "旅宿 Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동3길%2012", type: "nmap" },
+          { label: "首爾站往旅宿路線", url: "https://www.google.com/maps/dir/Seoul+Station,+405+%ED%95%9C%EA%B0%95%EB%8C%80%EB%A1%9C,+%EC%9A%A9%EC%82%B0%EA%B5%AC+%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C,+South+Korea/Unit+M+Hostel+Myeongdong,+4%EC%B8%B5+5%EC%B8%B5,+%EB%AA%85%EB%8F%99%EB%B9%8C%EB%94%A9,+12+%EB%AA%85%EB%8F%993%EA%B8%B8,+%EC%A4%91%EA%B5%AC+%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C,+South+Korea/data=!4m18!4m17!1m5!1m1!19sChIJlU6-zWiifDURBCDQ_VkAI7s!2m2!1d126.9708338!2d37.5540455!1m5!1m1!19sChIJl5nBywGjfDURso6FxTdIcfY!2m2!1d126.98362069999999!2d37.564242899999996!2m3!6e0!7e2!8j1798735200!3e3?entry=gemini&utm_source=gemini&utm_campaign=gem-default", type: "route" }
+        ]
+      }
+    ],
+    arexTicket: {
+      trainNo: "A1036",
+      date: "2026/12/31（四）",
+      route: "仁川機場第二航廈（ICN T2）→ 首爾站（Seoul Station）",
+      departTime: "15:45",
+      arriveTime: "16:36",
+      duration: "51 分鐘",
+      car: "1 號車廂",
+      seats: ["3C", "3D"],
+      passengers: "成人 2 名（相鄰座位）",
+      bookingNo: null,
+      encryptedBundle: "assets/arex-tickets.enc.json",
+      tip: "一人掃一張 QR 進站；務必於出發前 3 分鐘（15:42 前）抵達月台。若入境延誤趕不上，發車前可改簽下班車。車票 QR 請勿公開分享。",
+      officialFareNote: "AREX 直達車官方成人單程票價 KRW 13,000／人（2 人 KRW 26,000）",
+      links: [
+        { label: "AREX 官網訂票／改簽", url: "https://www.airportrailroad.com/ticket/rsv", type: "ticket" }
+      ]
+    },
+    airportGuide: {
+      returnOptions: [
+        {
+          mode: "機場巴士 6015",
+          price: "官方成人 KRW 17,000／人",
+          detail: "明洞周邊上車直達仁川機場 T2，免搬行李上下樓梯；預留約 90 分鐘車程，建議 10:00 前出發。"
+        },
+        {
+          mode: "AREX 直達車",
+          price: "官方成人 KRW 13,000／人",
+          detail: "由明洞轉首爾站搭乘，車程 51 分鐘不塞車；如需訂票可上 AREX 官網預約。"
+        }
+      ],
+      apps: [
+        { name: "Naver Map", desc: "韓國必備導航，將所有景點餐廳加星號" },
+        { name: "CatchTable", desc: "國際版線上候位／搶訂位（金豬食堂、Artist Bakery、陵洞水芹菜、肉統領）" },
+        { name: "Papago", desc: "韓文菜單／招牌即時拍照翻譯" },
+        { name: "Uber / Kakao T", desc: "聖水洞→漢南洞、藥水→光化門叫車省轉乘" }
+      ]
+    },
+    urgentAlerts: [
+      {
+        title: "入境改填紙本入境卡",
+        text: "韓國 e-Arrival Card 系統維護至 1/6，涵蓋 12/31 抵達日！請隨身帶筆並抄好 Unit M Hostel 英文地址。",
+        tone: "warn"
+      },
+      {
+        title: "12/28（一）16:00 搶金豬食堂",
+        text: "透過 CatchTable 試搶 1/2 17:30–18:00；若未搶到，照原計畫 1/2 17:00 現場抽號。",
+        tone: "info",
+        link: { label: "CatchTable", url: "https://www.catchtable.net/shop/Goldpig" }
+      },
+      {
+        title: "12/29 前刷蠶室退票",
+        text: "蠶室樂天塔聖誕市集 Klook 免費票已滿，偶爾刷釋票；未搶到則 1/1 15:30 現場排隊。",
+        tone: "info",
+        link: { label: "Klook 連結", url: "https://www.klook.com/zh-TW/activity/240028-2026-lotte-town-christmas-market-general-admission-ticket/" }
+      },
+      {
+        title: "極寒＆元旦休店提醒",
+        text: "跨年夜近 -10°C 且明洞有大規模人車管制；1/1 韓國各大百貨（現代、樂天、新世界）依慣例元旦休店，COEX 商場照常開放。",
+        tone: "cold"
+      }
+    ],
+    footnote: "附註：浪漫漢江聖誕市集（12/24–12/27）已結束；The Hyundai Seoul H Village、樂天世界城堡燈光秀與狎鷗亭現代百貨僅展至 12/31；1/1 韓國各大百貨依慣例元旦休店，故相關行程已調整或移除。"
+  },
+
+  ITINERARY_DAYS: [
+    {
+      id: "day1",
+      dayLabel: "Day 1",
+      date: "12/31",
+      fullDate: "2026/12/31",
+      weekday: "四",
+      title: "明洞聖誕燈飾、韓牛與樂天跨年煙火",
+      summary: "仁川 T2 → AREX 直達車 → 首爾站轉明洞旅宿 → 樂天＆新世界聖誕巡禮 → 韓食王妃家 → 樂天 Young Plaza 跨年",
+      weatherTip: "跨年夜近 -10°C 且明洞有大規模人車管制，先備齊防寒裝備並記好回旅宿替代路線。",
+      hotelName: "Unit M Hostel Myeongdong",
+      coverImage: "assets/day1-myeongdong.jpg",
+      stops: [
+        {
+          id: "d1-s1",
+          time: "14:40",
+          duration: "約 65 分鐘",
+          transportMode: "flight",
+          transportLabel: "大韓 KE2022",
+          transportDetail: "大韓 KE2022 降落，入境提領行李後前往 T2 交通中心 B1 搭 AREX 直達車",
+          title: "仁川國際機場第二航廈（ICN T2）",
+          badge: "航班降落",
+          category: "transport",
+          notes: [
+            "落地距發車僅 65 分，下機請加快腳步",
+            "抵達填紙本入境卡，先抄住宿英文地址",
+            "趕時間可到首爾站再買／儲值交通卡"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7TZN-XaQezUR0UAqfjDR5eU", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/인천국제공항%20제2여객터미널", type: "nmap" },
+            { label: "AREX 訂票", url: "https://www.airportrailroad.com/ticket/rsv", type: "ticket" }
+          ]
+        },
+        {
+          id: "d1-s2",
+          time: "15:45",
+          duration: "約 51 分鐘",
+          transportMode: "arex",
+          transportLabel: "AREX 直達車",
+          transportDetail: "15:45 仁川 T2 發車 → 16:36 抵首爾站（51 分鐘），轉地鐵 4 號線 2 站至「明洞站」（或公車 152 號 2 站至樂天 Young Plaza）",
+          title: "AREX 機場快線直達車 A1036",
+          badge: "已訂位",
+          category: "transport",
+          notes: [
+            "1 號車廂 3C、3D（至「航班住宿」分頁輸入密碼查看預訂編號與 QR）",
+            "一人掃一張 QR，最晚 15:42 抵達月台",
+            "若入境延誤趕不上，發車前改簽下班車"
+          ],
+          links: [
+            { label: "首爾站往旅宿路線", url: "https://www.google.com/maps/dir/Seoul+Station,+405+%ED%95%9C%EA%B0%95%EB%8C%80%EB%A1%9C,+%EC%9A%A9%EC%82%B0%EA%B5%AC+%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C,+South+Korea/Unit+M+Hostel+Myeongdong,+4%EC%B8%B5+5%EC%B8%B5,+%EB%AA%85%EB%8F%99%EB%B9%8C%EB%94%A9,+12+%EB%AA%85%EB%8F%993%EA%B8%B8,+%EC%A4%91%EA%B5%AC+%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C,+South+Korea/data=!4m18!4m17!1m5!1m1!19sChIJlU6-zWiifDURBCDQ_VkAI7s!2m2!1d126.9708338!2d37.5540455!1m5!1m1!19sChIJl5nBywGjfDURso6FxTdIcfY!2m2!1d126.98362069999999!2d37.564242899999996!2m3!6e0!7e2!8j1798735200!3e3?entry=gemini&utm_source=gemini&utm_campaign=gem-default", type: "route" },
+            { label: "AREX 官網", url: "https://www.airportrailroad.com/ticket/rsv", type: "ticket" }
+          ]
+        },
+        {
+          id: "d1-s3",
+          time: "17:15",
+          duration: "約 1 小時",
+          transportMode: "subway",
+          transportLabel: "地鐵 4 號線／公車",
+          transportDetail: "16:36 抵首爾站後轉地鐵 4 號線至明洞站（或 152 公車）步行抵達，總程約 30–40 分鐘",
+          title: "Unit M Hostel Myeongdong",
+          badge: "已確認",
+          category: "hotel",
+          notes: [
+            "卸下行李並換穿全套防寒裝備",
+            "先記好避開跨年管制區的回程巷弄路線"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJl5nBywGjfDURso6FxTdIcfY", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동3길%2012", type: "nmap" }
+          ]
+        },
+        {
+          id: "d1-s4",
+          time: "18:15",
+          duration: "約 45 分鐘",
+          transportMode: "walk",
+          transportLabel: "步行",
+          transportDetail: "從明洞旅宿步行前往",
+          title: "明洞樂天百貨聖誕村",
+          badge: "必拍景點",
+          category: "spot",
+          notes: [
+            "必拍外牆華麗燈飾與冬季聖誕村造景",
+            "順便先勘查晚間樂天 Young Plaza 跨年場地"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" }
+          ]
+        },
+        {
+          id: "d1-s5",
+          time: "19:00",
+          duration: "約 1.5 小時",
+          transportMode: "walk",
+          transportLabel: "步行約 5 分鐘",
+          transportDetail: "由樂天百貨步行約 5 分鐘",
+          title: "明洞新世界百貨聖誕燈光秀＆市集",
+          badge: "必拍景點",
+          category: "spot",
+          notes: [
+            "燈光秀 17:00 起輪播，對街拍最清楚",
+            "餐前拍完外牆投影並快逛周邊市集"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJGXh8WPGifDURZOTN-wc3Tdc", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/신세계백화점%20본점", type: "nmap" }
+          ]
+        },
+        {
+          id: "d1-s6",
+          time: "20:30",
+          duration: "約 1 小時 15 分",
+          transportMode: "walk",
+          transportLabel: "步行即達",
+          transportDetail: "位於明洞7街21 B101，明洞商圈步行即達",
+          title: "韓食王妃家 乙支路店",
+          badge: "已訂位",
+          category: "food",
+          notes: [
+            "預約 20:30–21:00，務必準時入座",
+            "必吃專人代烤調味牛排與韓牛拼盤"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJuUKJVACjfDURnW1f6CkorhQ", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동7길%2021", type: "nmap" }
+          ]
+        },
+        {
+          id: "d1-s7",
+          time: "21:45",
+          duration: "約 2.5 小時（至倒數結束）",
+          transportMode: "walk",
+          transportLabel: "步行約 5 分鐘",
+          transportDetail: "晚餐後直接由王妃家步行約 5 分鐘至樂天 Young Plaza ＆樂天百貨本館前廣場",
+          title: "明洞樂天 Young Plaza「2027 明洞廣場跨年節」主場",
+          badge: "跨年主場",
+          category: "spot",
+          notes: [
+            "21:30 遊行、23:00 舞台表演，餐後直接卡位",
+            "00:00 巨型螢幕倒數加 3 分鐘煙火雷射秀",
+            "散場走替代巷弄步行回旅宿免擠地鐵"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" }
+          ]
+        }
+      ],
+      backups: [
+        {
+          id: "d1-b1",
+          tag: "跨年備案",
+          transportMode: "walk",
+          transportLabel: "步行 15–20 分鐘",
+          title: "光化門廣場",
+          detail: "想聽樂團現場演唱與大螢幕倒數首選",
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrUQcQuuifDUR-IWAEQylVek", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" }
+          ]
+        },
+        {
+          id: "d1-b2",
+          tag: "跨年備案",
+          transportMode: "subway",
+          transportLabel: "地鐵 4 號線 2 站",
+          title: "東大門設計廣場 DDP",
+          detail: "想看屋頂煙火與 DJ 派對可改去此處（東大門歷史文化公園站）",
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ8xRYr29FezUR3AtFqx2pIlw", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/동대문디자인플라자", type: "nmap" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "day2",
+      dayLabel: "Day 2",
+      date: "01/01",
+      fullDate: "2027/01/01",
+      weekday: "五",
+      title: "鹽麵包古宮晨遊與江南蠶室聖誕巡禮",
+      summary: "安國鹽麵包 → 景福宮 → 三成洞 COEX → 蠶室樂天塔 → 味贊王鹽烤肉",
+      weatherTip: "1/1 元旦多數百貨休店（COEX 商場照常開放），出發前請先確認餐廳元旦營業狀態。",
+      hotelName: "Unit M Hostel Myeongdong",
+      coverImage: "assets/day2-gyeongbokgung.jpg",
+      stops: [
+        {
+          id: "d2-s1",
+          time: "08:30",
+          duration: "約 1 小時",
+          transportMode: "subway",
+          transportLabel: "地鐵 3 號線",
+          transportDetail: "搭地鐵 3 號線至「安國站」1 號出口出站即達",
+          title: "Artist Bakery 安國店",
+          badge: "CatchTable 候位",
+          category: "food",
+          notes: [
+            "必吃原味、檸檬凝乳與松露鹽麵包",
+            "排外帶最省時，先於 Naver Map 查元旦營業（07:00 機台／外帶較快）"
+          ],
+          links: [
+            { label: "CatchTable", url: "https://www.catchtable.net/shop/artistbakery", type: "book" },
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJp1npFq-jfDURtn6eZYt-FZY", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/아티스트베이커리%20안국", type: "nmap" }
+          ]
+        },
+        {
+          id: "d2-s2",
+          time: "09:45",
+          duration: "約 1 小時 45 分",
+          transportMode: "walk",
+          transportLabel: "步行 5–10 分鐘",
+          transportDetail: "由 Artist Bakery 步行約 5–10 分鐘",
+          title: "景福宮",
+          badge: "門票 KRW 3,000／人",
+          category: "spot",
+          notes: [
+            "看守門將換崗、逛勤政殿與慶會樓",
+            "成人官方門票 KRW 3,000（穿韓服免費入場）",
+            "光化門市集晚間才開，已改排 Day 3 晚上"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJod7tSseifDUR9hXHLFNGMIs", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/경복궁", type: "nmap" }
+          ]
+        },
+        {
+          id: "d2-s3",
+          time: "11:30",
+          duration: "約 1.5 小時（含移動）",
+          transportMode: "walk",
+          transportLabel: "彈性移動",
+          transportDetail: "於安國／三清洞周邊用餐，或提早搭車進 COEX 商場吃午餐",
+          title: "彈性午餐時段",
+          badge: "彈性安排",
+          category: "food",
+          notes: [
+            "依當日元旦營業狀況與胃口彈性決定",
+            "COEX 商場內餐廳元旦選擇多且免吹風"
+          ],
+          links: []
+        },
+        {
+          id: "d2-s4",
+          time: "13:15",
+          duration: "約 2 小時",
+          transportMode: "subway",
+          transportLabel: "地鐵 2 號線",
+          transportDetail: "搭地鐵 2 號線至「三成站」直通商場（三成現代百貨元旦休店，專心逛 COEX 商場）",
+          title: "COEX 星空圖書館 ＆ 洲際 Parnas 聖誕市集",
+          badge: "展期至 1/31",
+          category: "spot",
+          notes: [
+            "必拍巨型金色聖誕樹與高聳書牆",
+            "展期至 1/31，室內連通順逛 Parnas 市集"
+          ],
+          links: [
+            { label: "COEX Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJu5Gg2hWkfDURl7NN7FpFnis", type: "gmap" },
+            { label: "COEX Naver Map", url: "https://map.naver.com/p/search/별마당도서관", type: "nmap" },
+            { label: "Parnas Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJUaViwBqkfDURCliWomwg4-E", type: "gmap" },
+            { label: "Parnas Naver Map", url: "https://map.naver.com/p/search/그랜드%20인터컨티넨탈%20서울%20파르나스", type: "nmap" }
+          ]
+        },
+        {
+          id: "d2-s5",
+          time: "15:30",
+          duration: "約 3 小時",
+          transportMode: "subway",
+          transportLabel: "地鐵 2 號線 2 站",
+          transportDetail: "三成站搭地鐵 2 號線僅 2 站至「蠶室站」",
+          title: "蠶室樂天塔聖誕市集",
+          badge: "現場排隊候位",
+          category: "spot",
+          notes: [
+            "Klook 免費票已滿，15:30 提早現場排隊登記",
+            "18:00 起每整點有燈光秀，爆滿改逛樂天購物城"
+          ],
+          links: [
+            { label: "Klook 刷退票（12/29 前）", url: "https://www.klook.com/zh-TW/activity/240028-2026-lotte-town-christmas-market-general-admission-ticket/", type: "ticket" },
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJW2ZfkQqlfDUR4vz9Xs0Q66s", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데월드타워", type: "nmap" }
+          ]
+        },
+        {
+          id: "d2-s6",
+          time: "19:00",
+          duration: "約 1.5–2 小時",
+          transportMode: "subway",
+          transportLabel: "地鐵 2 號線 1 站",
+          transportDetail: "蠶室站搭地鐵 2 號線僅 1 站即達（蠶室新川站）",
+          title: "味贊王鹽烤肉 蠶室新川店",
+          badge: "現場候位",
+          category: "food",
+          notes: [
+            "必吃專人代烤 3.5cm 厚切熟成五花",
+            "加點梅花肉與石鍋飯，先查 Naver Map 元旦營業"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJV8ZYKeKlfDURoxthzXl4rvY", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20잠실새내점", type: "nmap" }
+          ]
+        }
+      ],
+      backups: [
+        {
+          id: "d2-b1",
+          tag: "午餐備案（有開＋想吃再去）",
+          transportMode: "bus",
+          transportLabel: "公車／計程車 10–25 分",
+          title: "麵首爾（면서울）【現場候位】",
+          detail: "水仁・盆唐線「狎鷗亭羅德奧站」步行 5 分鐘。米其林必比登，必吃紫蘇油麵與餃子；轉乘稍耗時，元旦有開且想吃再去即可。",
+          links: [
+            { label: "官方 IG", url: "https://www.instagram.com/myeonseoul", type: "ig" },
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOY1bNEqjfDUR8pHYAdJ029M", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/면서울", type: "nmap" }
+          ]
+        },
+        {
+          id: "d2-b2",
+          tag: "晚餐分店備案",
+          transportMode: "subway",
+          transportLabel: "依當下位置",
+          title: "味贊王鹽烤肉（三成直營店／鐘路店）",
+          detail: "COEX 旁可選三成直營店；回明洞周邊可選鐘路店，依當下位置彈性替換免多繞路。",
+          links: [
+            { label: "三成 Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJDarDqv6lfDURu9cbYwBhG5w", type: "gmap" },
+            { label: "三成 Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20삼성직영점", type: "nmap" },
+            { label: "鐘路 Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOeXu3JajfDURlWbm5cBI1so", type: "gmap" },
+            { label: "鐘路 Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20종로점", type: "nmap" }
+          ]
+        },
+        {
+          id: "d2-b3",
+          tag: "21:30 宵夜續攤",
+          transportMode: "subway",
+          transportLabel: "地鐵至鐘路三街站",
+          title: "鐘路三街布帳馬車一條街",
+          detail: "出站即見橘紅帳篷街。必吃熱魚板湯、辣炒年糕與無骨雞爪；部分攤位只收現金，請備妥韓元現鈔。",
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJhxkAv92ifDURoaOgcs0FziQ", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "day3",
+      dayLabel: "Day 3",
+      date: "01/02",
+      fullDate: "2027/01/02",
+      weekday: "六",
+      title: "聖水＆漢南洞慢逛、金豬食堂與光化門夜市集",
+      summary: "聖水洞早午餐＆慢逛 → 漢南洞 Depound＆街區 → 藥水站金豬食堂 → 光化門聖誕市集",
+      weatherTip: "白天逛街行程長且室內暖氣強，洋蔥式穿脫配好走鞋，晚上逛市集記得加圍巾手套。",
+      hotelName: "Unit M Hostel Myeongdong",
+      coverImage: "assets/day3-seongsu.jpg",
+      stops: [
+        {
+          id: "d3-s1",
+          time: "09:30",
+          duration: "約 1.5 小時",
+          transportMode: "subway",
+          transportLabel: "地鐵 2 號線",
+          transportDetail: "搭地鐵 2 號線至「聖水站」4 號出口步行 3–5 分鐘",
+          title: "陵洞水芹菜 聖水店",
+          badge: "現場候位",
+          category: "food",
+          notes: [
+            "米其林必比登，必喝清爽水芹牛骨湯",
+            "出發前查 Naver Map 週六開門時間（09:00 或 10:00）"
+          ],
+          links: [
+            { label: "CatchTable", url: "https://www.catchtable.net/shop/ndminari_seongsu", type: "book" },
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJxft0BAClfDURKXff2Q8CBWU", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/능동미나리%20성수점", type: "nmap" }
+          ]
+        },
+        {
+          id: "d3-s2",
+          time: "11:00",
+          duration: "約 3.5 小時",
+          transportMode: "walk",
+          transportLabel: "步行",
+          transportDetail: "吃完早午餐走出店門即為核心街區",
+          title: "聖水洞 演武場路潮流商圈慢逛",
+          badge: "潮流慢逛",
+          category: "shop",
+          notes: [
+            "11:00 起潮牌、香氛與快閃店陸續開門",
+            "拿掉汝矣島後可悠閒逛滿 3.5 小時加喝咖啡"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJgQD8o5OkfDUR6b0_C5FwjNk", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/성수동%20연무장길", type: "nmap" }
+          ]
+        },
+        {
+          id: "d3-s3",
+          time: "15:00",
+          duration: "約 1 小時 45 分",
+          transportMode: "taxi",
+          transportLabel: "計程車／地鐵",
+          transportDetail: "14:30 由聖水洞搭計程車過橋約 15–20 分鐘直達，或搭地鐵至「漢江鎮站」步行",
+          title: "漢南洞街區 ＆ Depound 漢南洞展間",
+          badge: "12:00–20:00",
+          category: "shop",
+          notes: [
+            "必逛泰迪熊雙面包、麂皮包與小羊吊飾",
+            "營業 12:00–20:00，順逛漢南洞設計師品牌"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/드파운드%20한남%20쇼룸", type: "nmap" }
+          ]
+        },
+        {
+          id: "d3-s4",
+          time: "17:00",
+          duration: "約 2.5–3 小時（含抽號候位）",
+          transportMode: "subway",
+          transportLabel: "地鐵 6 號線 2 站",
+          transportDetail: "16:45 自漢江鎮站搭 6 號線僅 2 站至「藥水站」，預計 17:00 抽號、18:00 用餐",
+          title: "金豬食堂（금돼지식당）",
+          badge: "12/28 搶訂位／現場抽號",
+          category: "food",
+          notes: [
+            "12/28 台灣 16:00 先試刷 CatchTable 搶訂位",
+            "未搶到則 17:00 現場抽號，必吃帶骨五花"
+          ],
+          links: [
+            { label: "CatchTable", url: "https://www.catchtable.net/shop/Goldpig", type: "book" },
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFRmIDRGjfDUR2nv7h8qMx2Y", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/금돼지식당", type: "nmap" }
+          ]
+        },
+        {
+          id: "d3-s5",
+          time: "20:30",
+          duration: "約 1–2 小時（營業至 22:30）",
+          transportMode: "taxi",
+          transportLabel: "地鐵 3→5 號線／計程車",
+          transportDetail: "餐後由藥水站搭地鐵 3 號線轉 5 號線至「光化門站」，或搭計程車約 15–20 分鐘",
+          title: "光化門聖誕市集（夜間限定）",
+          badge: "展期至 1/10",
+          category: "spot",
+          notes: [
+            "週六營業 17:30–22:30，展期至 1/10",
+            "晚餐後散步拍夜間聖誕樹與市集燈飾"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrUQcQuuifDUR-IWAEQylVek", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" }
+          ]
+        }
+      ],
+      backups: [
+        {
+          id: "d3-b1",
+          tag: "晚餐備案",
+          transportMode: "walk",
+          transportLabel: "明洞旅宿旁",
+          title: "肉統領 明洞本店【CatchTable 候位】",
+          detail: "營業至 23:00，金豬食堂久候備案，必吃濟州黑豬肉。",
+          links: [
+            { label: "CatchTable", url: "https://www.catchtable.net/shop/yuctongryoung_official", type: "book" },
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJxWxiPfGifDURBq3mcWArhHs", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/육통령%20명동점", type: "nmap" }
+          ]
+        },
+        {
+          id: "d3-b2",
+          tag: "21:30 宵夜續攤",
+          transportMode: "subway",
+          transportLabel: "地鐵 5 號線 1 站",
+          title: "鐘路三街布帳馬車一條街",
+          detail: "由光化門逛完搭地鐵 5 號線 1 站至「鐘路三街站」即達。最後一夜宵夜微醺，記得備妥韓元現鈔。",
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJhxkAv92ifDURoaOgcs0FziQ", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "day4",
+      dayLabel: "Day 4",
+      date: "01/03",
+      fullDate: "2027/01/03",
+      weekday: "日",
+      title: "明洞暖胃早餐與輕鬆返台",
+      summary: "明洞早餐＆退房 → 仁川機場 T2 → 退稅查驗＆免稅店 → 大韓 KE2027 返抵桃園 T1",
+      weatherTip: "退稅品若要託運須先完成海關確認再交寄行李，最晚 11:30 抵達仁川機場。",
+      hotelName: "溫暖的家（15:55 抵桃園 T1）",
+      coverImage: "assets/day4-airport.jpg",
+      stops: [
+        {
+          id: "d4-s1",
+          time: "08:30",
+          duration: "約 1.5 小時",
+          transportMode: "walk",
+          transportLabel: "步行",
+          transportDetail: "旅宿周邊步行用餐後返回 Unit M Hostel Myeongdong",
+          title: "明洞早餐 ＆ 旅宿退房",
+          badge: "退房截止 11:00",
+          category: "hotel",
+          notes: [
+            "必吃熱鮑魚粥或 Isaac Toast 暖胃",
+            "整理戰利品、分類退稅品並辦理退房"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJl5nBywGjfDURso6FxTdIcfY", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동3길%2012", type: "nmap" }
+          ]
+        },
+        {
+          id: "d4-s2",
+          time: "10:00",
+          duration: "約 1.5 小時",
+          transportMode: "bus",
+          transportLabel: "6015 機場巴士／AREX",
+          transportDetail: "搭 6015 機場巴士或 AREX 機場快線直達車",
+          title: "前往仁川國際機場（ICN T2）",
+          badge: "最晚 11:30 抵達",
+          category: "transport",
+          notes: [
+            "預留 90 分鐘交通，最晚 11:30 抵機場",
+            "6015 巴士成人官方票價 KRW 17,000／人；AREX 直達車官方價 KRW 13,000／人"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7TZN-XaQezUR0UAqfjDR5eU", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/인천국제공항%20제2여객터미널", type: "nmap" },
+            { label: "AREX 訂票", url: "https://www.airportrailroad.com/ticket/rsv", type: "ticket" }
+          ]
+        },
+        {
+          id: "d4-s3",
+          time: "11:30",
+          duration: "約 2 小時",
+          transportMode: "walk",
+          transportLabel: "航廈內步行",
+          transportDetail: "仁川國際機場第二航廈出境大廳",
+          title: "機場退稅查驗、報到與免稅店補貨",
+          badge: "出境手續",
+          category: "shop",
+          notes: [
+            "託運退稅品先過退稅機／海關確認再交行李",
+            "退稅額逾 7.5 萬或單件逾 100 萬韓元必查驗",
+            "完成大韓 KE2027 託運後進免稅店最後採買"
+          ],
+          links: []
+        },
+        {
+          id: "d4-s4",
+          time: "13:50",
+          duration: "飛行 3h 05m",
+          transportMode: "flight",
+          transportLabel: "大韓 KE2027",
+          transportDetail: "13:50 起飛，飛行 3 小時 5 分",
+          title: "大韓航空 KE2027 返抵台灣",
+          badge: "15:55 抵桃園 T1",
+          category: "transport",
+          notes: [
+            "預計 15:55 返抵桃園國際機場 T1",
+            "平安回家整理戰利品與滿滿回憶！"
+          ],
+          links: []
+        }
+      ],
+      backups: []
+    }
+  ],
+
+  EXPENSE_CATEGORIES: ["餐飲", "住宿", "交通", "門票", "伴手禮", "購物", "保險通訊", "其他"],
+
+  DEFAULT_EXPENSES: [
+    {
+      id: "exp-flight",
+      date: "2026-12-31",
+      title: "大韓航空來回機票（KE2022／KE2027，2 人）",
+      category: "交通",
+      amount: 0,
+      currency: "TWD",
+      payer: "Kevin",
+      splitType: "all",
+      status: "paid",
+      note: "已訂票・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-hotel",
+      date: "2026-12-31",
+      title: "Unit M Hostel Myeongdong（3 晚住宿）",
+      category: "住宿",
+      amount: 0,
+      currency: "TWD",
+      payer: "Kevin",
+      splitType: "all",
+      status: "paid",
+      note: "3 晚已確認・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-arex-out",
+      date: "2026-12-31",
+      title: "去程 AREX 直達車 A1036（3C、3D 共 2 人）",
+      category: "交通",
+      amount: 26000,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "paid",
+      note: "已訂位 A1036｜官方成人價 KRW 13,000 × 2，若為優惠價可修改",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-esim",
+      date: "2026-12-31",
+      title: "韓國上網卡／eSIM（SKT 或 KT，2 人）",
+      category: "保險通訊",
+      amount: 0,
+      currency: "TWD",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "行前預購・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-insurance",
+      date: "2026-12-31",
+      title: "旅平險與旅遊不便險（2 人）",
+      category: "保險通訊",
+      amount: 0,
+      currency: "TWD",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "含冬季降雪延誤＆海外醫療・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-tmoney",
+      date: "2026-12-31",
+      title: "T-Money／WOWPASS 交通卡購卡＆儲值",
+      category: "交通",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "現場支付預留・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-wangbijib",
+      date: "2026-12-31",
+      title: "韓食王妃家 乙支路店（Day 1 晚餐）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "已訂位 20:30・現場支付待填金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-artist",
+      date: "2027-01-01",
+      title: "Artist Bakery 安國店（Day 2 早餐）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "現場支付預留・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-gyeongbokgung",
+      date: "2027-01-01",
+      title: "景福宮門票（成人 2 人）",
+      category: "門票",
+      amount: 6000,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "官方票價 KRW 3,000 × 2（穿韓服免費・現場支付）",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-matchandeul",
+      date: "2027-01-01",
+      title: "味贊王鹽烤肉 蠶室新川店（Day 2 晚餐）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "現場支付預留・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-ndminari",
+      date: "2027-01-02",
+      title: "陵洞水芹菜 聖水店（Day 3 早午餐）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "現場支付預留・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-goldpig",
+      date: "2027-01-02",
+      title: "金豬食堂（Day 3 晚餐）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "現場支付預留・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-pojangmacha",
+      date: "2027-01-02",
+      title: "鐘路三街布帳馬車／聖誕市集小吃（現金）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "部分攤位僅收韓元現金・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-d4-breakfast",
+      date: "2027-01-03",
+      title: "明洞早餐（鮑魚粥／Isaac Toast）",
+      category: "餐飲",
+      amount: 0,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "現場支付預留・待填實付金額",
+      updatedAt: 1000
+    },
+    {
+      id: "exp-return-bus",
+      date: "2027-01-03",
+      title: "回程機場交通 6015 巴士（2 人預估）",
+      category: "交通",
+      amount: 34000,
+      currency: "KRW",
+      payer: "Kevin",
+      splitType: "all",
+      status: "unpaid",
+      note: "官方成人價 KRW 17,000 × 2（若改搭 AREX 為 KRW 26,000）",
+      updatedAt: 1000
+    }
+  ],
+
+  DEFAULT_PACKING: [
+    // 極寒洋蔥式穿搭
+    { id: "pk-1", category: "極寒洋蔥式穿搭", text: "發熱衣褲（上衣＋褲裝多件換洗）", assignee: "共同", checked: false, note: "夜間 -5°C 至 -10°C", updatedAt: 1000 },
+    { id: "pk-2", category: "極寒洋蔥式穿搭", text: "厚羽絨外套（防風防潑水）", assignee: "共同", checked: false, note: "室內暖氣強建議內搭好穿脫", updatedAt: 1000 },
+    { id: "pk-3", category: "極寒洋蔥式穿搭", text: "圍巾＆遮耳毛帽", assignee: "共同", checked: false, note: "跨年夜戶外待機必備", updatedAt: 1000 },
+    { id: "pk-4", category: "極寒洋蔥式穿搭", text: "觸控防風手套", assignee: "共同", checked: false, note: "邊滑 Naver Map 邊保暖", updatedAt: 1000 },
+    { id: "pk-5", category: "極寒洋蔥式穿搭", text: "厚襪＆好走保暖鞋", assignee: "共同", checked: false, note: "聖水漢南步行時間長", updatedAt: 1000 },
+    // 保暖與保濕小物
+    { id: "pk-6", category: "保暖與保濕小物", text: "貼式暖暖包（貼後腰）＆腳底暖暖包", assignee: "共同", checked: false, note: "跨年倒數與市集排隊救星", updatedAt: 1000 },
+    { id: "pk-7", category: "保暖與保濕小物", text: "手握式暖暖包", assignee: "共同", checked: false, note: "放口袋隨時暖手", updatedAt: 1000 },
+    { id: "pk-8", category: "保暖與保濕小物", text: "護唇膏＆高保濕乳液／護手霜", assignee: "共同", checked: false, note: "韓國冬天與室內暖氣極乾", updatedAt: 1000 },
+    // 3C 與電力裝備
+    { id: "pk-9", category: "3C 與電力裝備", text: "大容量行動電源＋充電線", assignee: "共同", checked: false, note: "低溫掉電快，務必隨身登機不可託運！", updatedAt: 1000 },
+    { id: "pk-10", category: "3C 與電力裝備", text: "韓國 220V 雙圓孔轉接頭", assignee: "共同", checked: false, note: "確認插座與變壓支援", updatedAt: 1000 },
+    { id: "pk-11", category: "3C 與電力裝備", text: "eSIM／上網卡（含退卡針）", assignee: "共同", checked: false, note: "優先選 SKT 或 KT 原生線路", updatedAt: 1000 },
+    // 證件與支付
+    { id: "pk-12", category: "證件與支付", text: "護照（效期滿 6 個月以上）", assignee: "共同", checked: false, note: "台灣免申請 K-ETA", updatedAt: 1000 },
+    { id: "pk-13", category: "證件與支付", text: "原子筆（填寫紙本入境卡用）", assignee: "共同", checked: false, note: "e-Arrival 維護至 1/6，必帶！", updatedAt: 1000 },
+    { id: "pk-14", category: "證件與支付", text: "離線電子機票、訂房單＆AREX QR 車票", assignee: "共同", checked: false, note: "3C／3D 各掃一張存手機相簿", updatedAt: 1000 },
+    { id: "pk-15", category: "證件與支付", text: "海外高回饋信用卡", assignee: "共同", checked: false, note: "百貨、餐廳、咖啡廳多支援刷卡", updatedAt: 1000 },
+    { id: "pk-16", category: "證件與支付", text: "適量韓元現金", assignee: "共同", checked: false, note: "鐘路三街布帳馬車＆聖誕市集攤位", updatedAt: 1000 },
+    { id: "pk-17", category: "證件與支付", text: "T-Money／WOWPASS 交通卡", assignee: "共同", checked: false, note: "若無可抵首爾站／仁川機場購買儲值", updatedAt: 1000 },
+    // 退稅與隨身小物
+    { id: "pk-18", category: "退稅與隨身小物", text: "退稅戰利品分類袋＆收據夾", assignee: "共同", checked: false, note: "託運退稅品回程須先掃描／海關查驗", updatedAt: 1000 },
+    { id: "pk-19", category: "退稅與隨身小物", text: "摺疊購物袋（聖水＆漢南逛街用）", assignee: "共同", checked: false, note: "韓國提袋多需付費", updatedAt: 1000 }
+  ],
+
+  DEFAULT_TODOS: [
+    // 訂票與入境準備
+    { id: "td-1", category: "訂票與入境準備", text: "確認護照效期滿 6 個月以上，電子機票與 Unit M Hostel 訂房確認單離線存手機", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-2", category: "訂票與入境準備", text: "準備紙本入境卡住宿英文地址（e-Arrival Card 維護至 1/6）：Unit M Hostel, 12 Myeongdong 3-gil, Jung-gu, Seoul", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-3", category: "訂票與入境準備", text: "投保旅平險與不便險（涵蓋冬季降雪班機延誤與海外醫療）", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-4", category: "訂票與入境準備", text: "預訂韓國上網卡／eSIM（優先 SKT 或 KT 原生線路）", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-5", category: "訂票與入境準備", text: "12/29 前刷蠶室樂天塔聖誕市集退票（未搶到則 1/1 15:30 現場排隊候位）", checked: false, links: [{ label: "Klook 連結", url: "https://www.klook.com/zh-TW/activity/240028-2026-lotte-town-christmas-market-general-admission-ticket/" }], updatedAt: 1000 },
+    { id: "td-6", category: "訂票與入境準備", text: "在 Naver Map 標記 12/31 跨年夜避開主舞台管制區步行回 Unit M Hostel 的替代巷弄路線", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-7", category: "訂票與入境準備", text: "去程 AREX A1036 已訂位（3C／3D），將兩張 QR 離線存手機；回程 1/3 可再訂快線或搭 6015 巴士", checked: true, links: [{ label: "AREX 官網", url: "https://www.airportrailroad.com/ticket/rsv" }], updatedAt: 1000 },
+    // 訂位與候位準備
+    { id: "td-8", category: "訂位與候位準備", text: "12/28（一）台灣 16:00 試搶金豬食堂 1/2 17:30–18:00 訂位（未搶到則 17:00 現場抽號）", checked: false, links: [{ label: "CatchTable 金豬食堂", url: "https://www.catchtable.net/shop/Goldpig" }], updatedAt: 1000 },
+    { id: "td-9", category: "訂位與候位準備", text: "確認已訂位：Day 1（12/31）20:30–21:00 韓食王妃家 乙支路店（明洞7街21 B101）", checked: true, links: [], updatedAt: 1000 },
+    { id: "td-10", category: "訂位與候位準備", text: "下載並註冊必備 App：CatchTable 國際版、Naver Map（加星號）、Papago、Uber／Kakao T", checked: false, links: [{ label: "CatchTable 國際版", url: "https://www.catchtable.net/" }], updatedAt: 1000 },
+    { id: "td-11", category: "訂位與候位準備", text: "出發前上 Naver Map 確認元旦 1/1 營業狀態（Artist Bakery、味贊王、麵首爾）＆陵洞水芹菜週六開門時間", checked: false, links: [], updatedAt: 1000 },
+    // 換匯與支付
+    { id: "td-12", category: "換匯與支付", text: "準備海外回饋信用卡、適量韓元現鈔（布帳馬車／市集攤位用）與交通卡（T-Money／WOWPASS）", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-13", category: "換匯與支付", text: "起飛前 24 小時線上報到，再次確認仁川機場航廈（T2）", checked: false, links: [], updatedAt: 1000 }
+  ],
+
+  DEFAULT_CHECKINS: [
+    // Day 1 Spots & Food
+    {
+      id: "ck-lotte-christmas",
+      type: "spot",
+      day: "Day 1 · 12/31",
+      title: "明洞樂天百貨聖誕村",
+      subtitle: "外牆華麗燈飾＆冬季聖誕村造景",
+      mustDo: "必拍外牆燈飾，順便勘查跨年場地",
+      defaultImage: "assets/day1-myeongdong.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-shinsegae-lights",
+      type: "spot",
+      day: "Day 1 · 12/31",
+      title: "新世界百貨聖誕燈光秀＆市集",
+      subtitle: "巨型外牆聖誕投影秀",
+      mustDo: "17:00 起輪播，站對街拍最清楚！",
+      defaultImage: "assets/day1-myeongdong.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJGXh8WPGifDURZOTN-wc3Tdc", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/신세계백화점%20본점", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-wangbijib",
+      type: "food",
+      day: "Day 1 · 12/31",
+      title: "韓食王妃家 乙支路店",
+      subtitle: "明洞7街21 B101【20:30 已訂位】",
+      mustDo: "必吃專人代烤調味牛排＆韓牛拼盤",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJuUKJVACjfDURnW1f6CkorhQ", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동7길%2021", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-nye-lotte",
+      type: "spot",
+      day: "Day 1 · 12/31",
+      title: "2027 明洞廣場跨年節主場",
+      subtitle: "樂天 Young Plaza 前廣場",
+      mustDo: "00:00 巨型螢幕倒數＆3 分鐘煙火雷射秀",
+      defaultImage: "assets/cover-seoul.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    // Day 2 Spots & Food
+    {
+      id: "ck-artist-bakery",
+      type: "food",
+      day: "Day 2 · 01/01",
+      title: "Artist Bakery 安國店",
+      subtitle: "超人氣手工鹽麵包名店",
+      mustDo: "原味、檸檬凝乳、松露鹽麵包",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "CatchTable", url: "https://www.catchtable.net/shop/artistbakery", type: "book" },
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJp1npFq-jfDURtn6eZYt-FZY", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/아티스트베이커리%20안국", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-gyeongbokgung",
+      type: "spot",
+      day: "Day 2 · 01/01",
+      title: "景福宮",
+      subtitle: "朝鮮王室正宮・冬季雪景",
+      mustDo: "看守門將換崗、勤政殿與慶會樓",
+      defaultImage: "assets/day2-gyeongbokgung.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJod7tSseifDUR9hXHLFNGMIs", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/경복궁", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-coex-starfield",
+      type: "spot",
+      day: "Day 2 · 01/01",
+      title: "COEX 星空圖書館",
+      subtitle: "巨型金色聖誕樹＆高聳書牆",
+      mustDo: "展期至 1/31，一二樓不同角度都超好拍",
+      defaultImage: "assets/day2-gyeongbokgung.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJu5Gg2hWkfDURl7NN7FpFnis", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/별마당도서관", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-parnas",
+      type: "spot",
+      day: "Day 2 · 01/01",
+      title: "洲際 Parnas 聖誕市集",
+      subtitle: "COEX 連通室內冬季造景",
+      mustDo: "順逛室內聖誕裝置拍夢幻暖光",
+      defaultImage: "assets/day2-gyeongbokgung.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJUaViwBqkfDURCliWomwg4-E", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/그랜드%20인터컨티넨탈%20서울%20파르나스", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-lotte-tower-market",
+      type: "spot",
+      day: "Day 2 · 01/01",
+      title: "蠶室樂天塔聖誕市集",
+      subtitle: "歐風木屋市集＆每整點燈光秀",
+      mustDo: "15:30 現場排隊登記、18:00 看整點燈光秀",
+      defaultImage: "assets/cover-seoul.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJW2ZfkQqlfDUR4vz9Xs0Q66s", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/롯데월드타워", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-matchandeul",
+      type: "food",
+      day: "Day 2 · 01/01",
+      title: "味贊王鹽烤肉 蠶室新川店",
+      subtitle: "3.5cm 厚切熟成五花烤肉",
+      mustDo: "專人代烤五花肉＋梅花肉＋石鍋飯",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJV8ZYKeKlfDURoxthzXl4rvY", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20잠실새내점", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    // Day 3 Spots & Food
+    {
+      id: "ck-ndminari",
+      type: "food",
+      day: "Day 3 · 01/02",
+      title: "陵洞水芹菜 聖水店",
+      subtitle: "米其林必比登暖胃湯飯",
+      mustDo: "清爽香氣十足的水芹牛骨湯",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "CatchTable", url: "https://www.catchtable.net/shop/ndminari_seongsu", type: "book" },
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJxft0BAClfDURKXff2Q8CBWU", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/능동미나리%20성수점", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-seongsu",
+      type: "spot",
+      day: "Day 3 · 01/02",
+      title: "聖水洞 演武場路街區",
+      subtitle: "紅磚倉庫咖啡廳＆潮流快閃店",
+      mustDo: "慢逛 3.5 小時＋打卡質感選品咖啡",
+      defaultImage: "assets/day3-seongsu.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJgQD8o5OkfDUR6b0_C5FwjNk", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/성수동%20연무장길", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-depound",
+      type: "spot",
+      day: "Day 3 · 01/02",
+      title: "Depound 漢南洞展間",
+      subtitle: "超人氣韓系設計師生活品牌",
+      mustDo: "泰迪熊雙面包、麂皮包、小羊吊飾",
+      defaultImage: "assets/day3-seongsu.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/드파운드%20한남%20쇼룸", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-goldpig",
+      type: "food",
+      day: "Day 3 · 01/02",
+      title: "金豬食堂（금돼지식당）",
+      subtitle: "米其林必比登排隊傳奇烤肉",
+      mustDo: "必吃帶骨五花肉＆泡菜鍋",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "CatchTable", url: "https://www.catchtable.net/shop/Goldpig", type: "book" },
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFRmIDRGjfDUR2nv7h8qMx2Y", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/금돼지식당", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-gwanghwamun",
+      type: "spot",
+      day: "Day 3 · 01/02",
+      title: "光化門聖誕市集",
+      subtitle: "夜間限定聖誕樹＆市集燈海",
+      mustDo: "營業 17:30–22:30，展期至 1/10",
+      defaultImage: "assets/day3-seongsu.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrUQcQuuifDUR-IWAEQylVek", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-pojangmacha",
+      type: "food",
+      day: "宵夜備案",
+      title: "鐘路三街布帳馬車一條街",
+      subtitle: "橘紅帳篷韓劇感宵夜街",
+      mustDo: "熱魚板湯、辣炒年糕、無骨雞爪（備現金）",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJhxkAv92ifDURoaOgcs0FziQ", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    }
+  ]
+};

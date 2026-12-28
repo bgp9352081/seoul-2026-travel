@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2026–2027 首爾跨年旅遊手冊｜4天3夜可愛手繪版</title>
+  <meta name="description" content="2026/12/31–2027/01/03 首爾四天三夜跨年完整旅遊手冊：航班住宿、AREX QR 車票、總支出分帳、每日行程時間軸、即時共編記帳、行李清單與拍立得打卡牆。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="caramel">
+  <div class="app-container">
+    <!-- Top Utility Bar -->
+    <header class="top-bar">
+      <div class="top-bar-group">
+        <button class="sync-pill" id="syncBtn" data-level="local" type="button" title="點擊設定多人共編與備份">
+          <span class="sync-dot"></span>
+          <span id="syncText">本機儲存</span>
+        </button>
+        <button class="btn btn-sm" id="travelersBtn" type="button">👥 旅伴設定</button>
+      </div>
+      <div class="top-bar-group">
+        <div class="theme-dots" aria-label="切換復古色系">
+          <span class="theme-dots-label">🎨 復古色系</span>
+          <button class="theme-dot active" data-theme="caramel" type="button" title="復古焦糖奶油"></button>
+          <button class="theme-dot" data-theme="matcha" type="button" title="抹茶奶霜"></button>
+          <button class="theme-dot" data-theme="berry" type="button" title="莓果復古"></button>
+          <button class="theme-dot" data-theme="showa" type="button" title="昭和藍調"></button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-card" aria-label="旅程總覽封面">
+      <div class="hero-content">
+        <div>
+          <span class="hero-eyebrow">✈️ 韓國・首爾 ｜ 4 天 3 夜跨年之旅</span>
+          <h1 class="hero-title" id="heroTitle">首爾跨年旅遊手冊</h1>
+          <p class="hero-subtitle" id="heroSubtitle"></p>
+        </div>
+
+        <div class="hero-meta-row" id="heroMetaRow"></div>
+
+        <div class="countdown-box" id="countdownBox" aria-label="出發倒數計時">
+          <div class="countdown-unit"><span class="countdown-num" id="cdDays">–</span><span class="countdown-lbl">天</span></div>
+          <div class="countdown-unit"><span class="countdown-num" id="cdHours">–</span><span class="countdown-lbl">時</span></div>
+          <div class="countdown-unit"><span class="countdown-num" id="cdMins">–</span><span class="countdown-lbl">分</span></div>
+          <div class="countdown-caption" id="cdCaption">距離 2026/12/31 11:05 桃園起飛</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/cover-seoul.jpg" alt="首爾冬季跨年手繪插畫封面">
+        <div class="hero-stamp">
+          <strong>SEOUL</strong>
+          <span>2026–2027</span>
+          <span>跨年快樂 ❄</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desktop Sticky 6-Tab Navigation -->
+    <nav class="desktop-nav" aria-label="旅遊手冊分頁導覽">
+      <button class="nav-btn active" data-tab="flight-hotel" type="button"><span class="nav-ico">✈️</span>航班住宿</button>
+      <button class="nav-btn" data-tab="summary" type="button"><span class="nav-ico">📊</span>支出總覽</button>
+      <button class="nav-btn" data-tab="itinerary" type="button"><span class="nav-ico">🗓️</span>每日行程</button>
+      <button class="nav-btn" data-tab="expenses" type="button"><span class="nav-ico">💰</span>共編記帳</button>
+      <button class="nav-btn" data-tab="packing" type="button"><span class="nav-ico">🧳</span>行李準備</button>
+      <button class="nav-btn" data-tab="checkins" type="button"><span class="nav-ico">📸</span>打卡景點</button>
+    </nav>
+
+    <!-- Main Content Tabs -->
+    <main>
+      <section class="tab-panel active" id="tab-flight-hotel"></section>
+      <section class="tab-panel" id="tab-summary"></section>
+      <section class="tab-panel" id="tab-itinerary"></section>
+      <section class="tab-panel" id="tab-expenses"></section>
+      <section class="tab-panel" id="tab-packing"></section>
+      <section class="tab-panel" id="tab-checkins"></section>
+    </main>
+
+    <footer class="site-footer" id="siteFooter">
+      資料來源：<a href="https://docs.google.com/document/d/1YufqsFzvQHCJnwpeviSJIGdxeSaVJGqXjLmt7rAfl4A/edit" target="_blank" rel="noopener">Google Doc《2026-2027 首爾四天三夜跨年完整行程表》↗</a>
+      ｜ 支援手機瀏覽、離線儲存與旅伴共編 ｜ 所有未確認實付金額皆標記為「待填」，絕無編造花費。
+    </footer>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="手機版分頁導覽">
+    <button class="mnav-btn active" data-tab="flight-hotel" type="button"><span class="ico">✈️</span>航班住宿</button>
+    <button class="mnav-btn" data-tab="summary" type="button"><span class="ico">📊</span>總支出</button>
+    <button class="mnav-btn" data-tab="itinerary" type="button"><span class="ico">🗓️</span>行程</button>
+    <button class="mnav-btn" data-tab="expenses" type="button"><span class="ico">💰</span>記帳</button>
+    <button class="mnav-btn" data-tab="packing" type="button"><span class="ico">🧳</span>行李</button>
+    <button class="mnav-btn" data-tab="checkins" type="button"><span class="ico">📸</span>打卡</button>
+  </nav>
+
+  <!-- Generic Modal Container -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">標題</h3>
+        <button class="modal-close" id="modalClose" type="button" aria-label="關閉">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="放大檢視圖片">
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-cap" id="lightboxCap"></div>
+    <button class="btn" id="lightboxClose" type="button">關閉檢視</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="sync.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
