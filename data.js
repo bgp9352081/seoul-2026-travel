@@ -341,7 +341,7 @@ window.TRAVEL_DATA = {
       weekday: "五",
       title: "鹽麵包古宮晨遊與江南蠶室聖誕巡禮",
       summary: "安國鹽麵包 → 景福宮 → 三成洞 COEX → 蠶室樂天塔 → 味贊王鹽烤肉",
-      weatherTip: "1/1 元旦多數百貨休店（COEX 商場照常開放），出發前請先確認餐廳元旦營業狀態。",
+      weatherTip: "1/1 元旦各大百貨本館（現代、樂天、新世界）休店，但四大主線（Artist Bakery、景福宮、COEX Mall、蠶室聖誕市集＆樂天世界購物城）皆正常開放！獨立餐廳出發前先看 Naver Map 或致電確認。",
       hotelName: "Unit M Hostel Myeongdong",
       coverImage: "assets/day2-gyeongbokgung.jpg",
       stops: [
@@ -357,7 +357,7 @@ window.TRAVEL_DATA = {
           category: "food",
           notes: [
             "必吃原味、檸檬凝乳與松露鹽麵包",
-            "排外帶最省時，先於 Naver Map 查元旦營業（07:00 機台／外帶較快）"
+            "全年無休（07:30–20:00），1/1 正常營業；07:00 現場機台開放抽號，排外帶最省時"
           ],
           links: [
             { label: "CatchTable", url: "https://www.catchtable.net/shop/artistbakery", type: "book" },
@@ -376,7 +376,7 @@ window.TRAVEL_DATA = {
           badge: "門票 KRW 3,000／人",
           category: "spot",
           notes: [
-            "看守門將換崗、逛勤政殿與慶會樓",
+            "1/1（五）正常開放 09:00–17:00（16:00 截止入場），10:00 守門將換崗剛好接上（僅遇 -10°C 極端酷寒可能異動）",
             "成人官方門票 KRW 3,000（穿韓服免費入場）",
             "光化門市集晚間才開，已改排 Day 3 晚上"
           ],
@@ -397,7 +397,7 @@ window.TRAVEL_DATA = {
           category: "food",
           notes: [
             "依當日元旦營業狀況與胃口彈性決定",
-            "COEX 商場內餐廳元旦選擇多且免吹風",
+            "最穩保底：提早進 COEX Mall／Parnas Mall 用餐（元旦確定全開、餐廳多免吹風）",
             "順路備案可選江南「山草醬蟹（산초）」或狎鷗亭「麵首爾」（詳見下方備案）"
           ],
           links: []
@@ -413,8 +413,8 @@ window.TRAVEL_DATA = {
           badge: "展期至 1/31",
           category: "spot",
           notes: [
-            "必拍巨型金色聖誕樹與高聳書牆",
-            "展期至 1/31，室內連通順逛 Parnas 市集"
+            "Starfield COEX Mall（10:30–22:00）與 Parnas Mall 元旦皆正常營業；隔壁現代百貨休館",
+            "洲際飯店大廳聖誕樹多於 12 月底～1 月初撤展，1/1 當作順路看，主拍星空圖書館金色聖誕樹"
           ],
           links: [
             { label: "COEX Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJu5Gg2hWkfDURl7NN7FpFnis", type: "gmap" },
@@ -434,8 +434,8 @@ window.TRAVEL_DATA = {
           badge: "現場排隊候位",
           category: "spot",
           notes: [
-            "Klook 免費票已滿，15:30 提早現場排隊登記",
-            "18:00 起每整點有燈光秀，爆滿改逛樂天購物城"
+            "展期至 2027/01/03，1/1 正常營運 11:30–22:00（21:30 最後入場）；15:30 現場排隊登記、18:00 起每整點燈光秀",
+            "旁邊「樂天世界購物城 Lotte World Mall」1/1 正常營業（休館的是隔壁樂天百貨本館＆Avenuel，別走錯棟）"
           ],
           links: [
             { label: "Klook 刷退票（12/29 前）", url: "https://www.klook.com/zh-TW/activity/240028-2026-lotte-town-christmas-market-general-admission-ticket/", type: "ticket" },
@@ -454,8 +454,8 @@ window.TRAVEL_DATA = {
           badge: "現場候位",
           category: "food",
           notes: [
-            "必吃專人代烤 3.5cm 厚切熟成五花",
-            "加點梅花肉與石鍋飯，先查 Naver Map 元旦營業"
+            "必吃專人代烤 3.5cm 厚切熟成五花，加點梅花肉與石鍋飯",
+            "蠶室新川店 02-425-6692（11:00–23:00），1/1 出發前先查 Naver Map；若元旦休，改去樂天世界購物城內餐廳或回三成直營店（02-558-6692）"
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJV8ZYKeKlfDURoxthzXl4rvY", type: "gmap" },
@@ -470,7 +470,7 @@ window.TRAVEL_DATA = {
           transportMode: "subway",
           transportLabel: "江南區廳站步行 3–5 分",
           title: "山草醬蟹（산초 Sancho）",
-          detail: "地址：首爾江南區島山大路46街11 1樓（新堂洞名店「산지」二號店）。招牌飽滿醬蟹、花蟹拌菜與烤年糕餅，吃完往 COEX 搭計程車約 10 分鐘超順路；營業約 11:30–22:30，出發前請於 Naver Map 確認 1/1 元旦營業與午休狀態。",
+          detail: "地址：首爾江南區島山大路46街11 1樓（新堂洞名店「산지」二號店）。招牌飽滿醬蟹、花蟹拌菜與烤年糕餅，吃完往 COEX 搭計程車約 10 分鐘超順路；⚠️ 預約平台標註國定假日（공휴일）可能休店，1/1 務必先查 Naver Map 或致電 0507-1371-7778 確認再前往。",
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "gmap" },
             { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "nmap" }
@@ -482,7 +482,7 @@ window.TRAVEL_DATA = {
           transportMode: "bus",
           transportLabel: "公車／計程車 10–25 分",
           title: "麵首爾（면서울）【現場候位】",
-          detail: "水仁・盆唐線「狎鷗亭羅德奧站」步行 5 分鐘。米其林必比登，必吃紫蘇油麵與餃子；轉乘稍耗時，元旦有開且想吃再去即可。",
+          detail: "水仁・盆唐線「狎鷗亭羅德奧站」步行 5 分鐘。米其林必比登，必吃紫蘇油麵與餃子；平常休週日（11:00–22:00，午休 15:00–17:00），1/1 營業請當天看官方 IG 或 Naver Map。",
           links: [
             { label: "官方 IG", url: "https://www.instagram.com/myeonseoul", type: "ig" },
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOY1bNEqjfDUR8pHYAdJ029M", type: "gmap" },
@@ -495,7 +495,7 @@ window.TRAVEL_DATA = {
           transportMode: "subway",
           transportLabel: "依當下位置",
           title: "味贊王鹽烤肉（三成直營店／鐘路店）",
-          detail: "COEX 旁可選三成直營店；回明洞周邊可選鐘路店，依當下位置彈性替換免多繞路。",
+          detail: "COEX 旁可選三成直營店（02-558-6692，全年無休機率最高且營業至凌晨 03:00）；回明洞周邊可選鐘路店（02-732-3236），依當下位置彈性替換免多繞路。",
           links: [
             { label: "三成 Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJDarDqv6lfDURu9cbYwBhG5w", type: "gmap" },
             { label: "三成 Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20삼성직영점", type: "nmap" },
