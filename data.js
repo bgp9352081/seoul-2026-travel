@@ -397,7 +397,8 @@ window.TRAVEL_DATA = {
           category: "food",
           notes: [
             "依當日元旦營業狀況與胃口彈性決定",
-            "COEX 商場內餐廳元旦選擇多且免吹風"
+            "COEX 商場內餐廳元旦選擇多且免吹風",
+            "順路備案可選江南「山草醬蟹（산초）」或狎鷗亭「麵首爾」（詳見下方備案）"
           ],
           links: []
         },
@@ -463,6 +464,18 @@ window.TRAVEL_DATA = {
         }
       ],
       backups: [
+        {
+          id: "d2-b-sancho",
+          tag: "午餐備案（醬蟹）",
+          transportMode: "subway",
+          transportLabel: "江南區廳站步行 3–5 分",
+          title: "山草醬蟹（산초 Sancho）",
+          detail: "地址：首爾江南區島山大路46街11 1樓（新堂洞名店「산지」二號店）。招牌飽滿醬蟹、花蟹拌菜與烤年糕餅，吃完往 COEX 搭計程車約 10 分鐘超順路；營業約 11:30–22:30，出發前請於 Naver Map 確認 1/1 元旦營業與午休狀態。",
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "nmap" }
+          ]
+        },
         {
           id: "d2-b1",
           tag: "午餐備案（有開＋想吃再去）",
@@ -1048,6 +1061,20 @@ window.TRAVEL_DATA = {
         { label: "CatchTable", url: "https://www.catchtable.net/shop/artistbakery", type: "book" },
         { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJp1npFq-jfDURtn6eZYt-FZY", type: "gmap" },
         { label: "Naver Map", url: "https://map.naver.com/p/search/아티스트베이커리%20안국", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-sancho",
+      type: "food",
+      day: "Day 2 · 01/01 備案",
+      title: "山草醬蟹（산초 Sancho）",
+      subtitle: "江南論峴／島山大路精緻醬蟹",
+      mustDo: "必吃飽滿醬蟹、花蟹拌菜＆烤年糕餅",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "nmap" }
       ],
       checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
     },
