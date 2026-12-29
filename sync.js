@@ -23,7 +23,7 @@
   function createDefaultState() {
     const d = window.TRAVEL_DATA;
     return {
-      schemaVersion: 1,
+      schemaVersion: 2,
       travelers: d.TRIP_META.defaultTravelers.slice(),
       travelersUpdatedAt: 1000,
       theme: "caramel",
@@ -165,13 +165,40 @@
       });
     }
 
+    migrateDefaultNames(state) {
+      const rename = (name) => (name === "Kevin" ? "Haowen" : name === "weiwen" ? "Weiwen" : name);
+      if (Array.isArray(state.travelers)) {
+        state.travelers = state.travelers.map(rename);
+      }
+      if (Array.isArray(state.expenses)) {
+        state.expenses.forEach((ex) => {
+          if (!ex) return;
+          if (ex.payer) ex.payer = rename(ex.payer);
+          if (ex.splitType && ex.splitType !== "all") ex.splitType = rename(ex.splitType);
+        });
+      }
+      if (Array.isArray(state.packing)) {
+        state.packing.forEach((pk) => {
+          if (pk && pk.assignee) pk.assignee = rename(pk.assignee);
+        });
+      }
+      state.schemaVersion = 2;
+      return state;
+    }
+
     loadLocal() {
       const def = createDefaultState();
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return def;
         const parsed = JSON.parse(raw);
-        return mergeStates(def, parsed);
+        const needsRenameMigration = Number(parsed.schemaVersion || 1) < 2;
+        const merged = mergeStates(def, parsed);
+        if (needsRenameMigration) {
+          this.migrateDefaultNames(merged);
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(merged)); } catch (_) {}
+        }
+        return merged;
       } catch (e) {
         console.warn("Failed to parse local state, using defaults:", e);
         return def;
