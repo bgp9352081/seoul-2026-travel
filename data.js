@@ -968,7 +968,11 @@ window.TRAVEL_DATA = {
     { id: "pk-17", category: "證件與支付", text: "T-Money／WOWPASS 交通卡", assignee: "共同", checked: false, note: "若無可抵首爾站／仁川機場購買儲值", updatedAt: 1000 },
     // 退稅與隨身小物
     { id: "pk-18", category: "退稅與隨身小物", text: "退稅戰利品分類袋＆收據夾", assignee: "共同", checked: false, note: "託運退稅品回程須先掃描／海關查驗", updatedAt: 1000 },
-    { id: "pk-19", category: "退稅與隨身小物", text: "摺疊購物袋（聖水＆漢南逛街用）", assignee: "共同", checked: false, note: "韓國提袋多需付費", updatedAt: 1000 }
+    { id: "pk-19", category: "退稅與隨身小物", text: "摺疊購物袋（聖水＆漢南逛街用）", assignee: "共同", checked: false, note: "韓國提袋多需付費", updatedAt: 1000 },
+    // 機上與睡眠小物
+    { id: "pk-20", category: "機上與睡眠小物", text: "眼罩", assignee: "共同", checked: false, note: "機上／旅宿補眠用", updatedAt: 1000 },
+    { id: "pk-21", category: "機上與睡眠小物", text: "耳塞", assignee: "共同", checked: false, note: "機上抗噪／旅宿好眠", updatedAt: 1000 },
+    { id: "pk-22", category: "機上與睡眠小物", text: "頸枕", assignee: "共同", checked: false, note: "桃園 ⇄ 仁川航班隨身攜帶", updatedAt: 1000 }
   ],
 
   DEFAULT_TODOS: [
