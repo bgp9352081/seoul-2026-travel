@@ -306,8 +306,45 @@
       <div class="alert-card tone-${esc(a.tone)}">
         <strong>${esc(a.title)}</strong>
         <div>${esc(a.text)} ${a.link ? `<a href="${esc(a.link.url)}" target="_blank" rel="noopener">${esc(a.link.label)} ↗</a>` : ""}</div>
+        ${a.zoomImage ? `<div style="margin-top:6px;"><button class="btn btn-sm btn-primary" data-zoom="${esc(a.zoomImage)}" data-cap="${esc(a.zoomCaption || a.title)}" type="button">${esc(a.zoomLabel || "查看圖片 🔍")}</button></div>` : ""}
       </div>
     `).join("");
+
+    const ac = m.arrivalCard;
+    const arrivalCardHtml = ac ? `
+      <div class="section-head">
+        <h2>📝 韓國紙本入境卡填寫對照圖</h2>
+        <span class="badge badge-warn">機上藍／黑筆英文大寫填寫</span>
+      </div>
+      <div class="card">
+        <figure class="arrival-card-figure" data-zoom="${esc(ac.image)}" data-cap="${esc(ac.caption)}">
+          <img class="arrival-card-img" src="${esc(ac.image)}" alt="${esc(ac.title)}">
+          <figcaption class="arrival-card-hint">點擊圖片可放大全螢幕，機上抄寫更清楚 🔍</figcaption>
+        </figure>
+        <div class="arrival-copy-grid">
+          <div class="arrival-copy-pill">
+            <span class="ac-label">在韓地址 Address in Korea</span>
+            <div class="ac-val">${esc(ac.addressCopy)}</div>
+            <div><button class="btn btn-sm btn-primary" data-copy="${esc(ac.addressCopy)}" data-copy-label="在韓英文地址" type="button">📋 複製地址</button></div>
+          </div>
+          <div class="arrival-copy-pill">
+            <span class="ac-label">在韓電話 Phone</span>
+            <div class="ac-val">${esc(ac.phoneCopy)}</div>
+            <div><button class="btn btn-sm" data-copy="${esc(ac.phoneCopy)}" data-copy-label="在韓聯絡電話" type="button">📋 複製電話</button></div>
+          </div>
+          <div class="arrival-copy-pill">
+            <span class="ac-label">離境日期 Departure Date</span>
+            <div class="ac-val">${esc(ac.departureDate)}</div>
+          </div>
+          <div class="arrival-copy-pill">
+            <span class="ac-label">離境航班 Departure Flight</span>
+            <div class="ac-val">${esc(ac.departureFlight)}</div>
+            <div><button class="btn btn-sm" data-copy="${esc(ac.departureFlight)}" data-copy-label="離境航班 KE2027" type="button">📋 複製班號</button></div>
+          </div>
+        </div>
+        <p class="arrival-card-note">💡 ${esc(ac.flightNote)}</p>
+      </div>
+    ` : "";
 
     const hotelsHtml = hotels.map((h, idx) => `
       <div class="card ${idx === 0 ? "card-tape" : ""}">
@@ -354,6 +391,8 @@
         ${renderFlightCard(m.flights.outbound, false)}
         ${renderFlightCard(m.flights.inbound, true)}
       </div>
+
+      ${arrivalCardHtml}
 
       <div class="section-head">
         <h2>🏨 住宿資訊</h2>
@@ -442,10 +481,11 @@
     panel.querySelectorAll("[data-copy]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const txt = btn.dataset.copy;
+        const label = btn.dataset.copyLabel || "英文地址";
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(txt).then(() => showToast("已複製英文地址！"));
+          navigator.clipboard.writeText(txt).then(() => showToast(`已複製${label}！`));
         } else {
-          showToast("請長按地址手動複製");
+          showToast("請長按文字手動複製");
         }
       });
     });

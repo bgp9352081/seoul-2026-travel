@@ -108,6 +108,16 @@ window.TRAVEL_DATA = {
         { label: "AREX 官網訂票／改簽", url: "https://www.airportrailroad.com/ticket/rsv", type: "ticket" }
       ]
     },
+    arrivalCard: {
+      image: "assets/arrival-card-guide.jpg",
+      title: "韓國紙本入境卡專屬填寫對照圖",
+      caption: "韓國紙本入境卡填寫對照圖（個資欄請依護照親填；離境航班建議填大韓新班號 KE2027）",
+      addressCopy: "UNIT M HOSTEL MYEONGDONG, 12 MYEONGDONG 3-GIL, 4-5FL, JUNG-GU, SEOUL 04534",
+      phoneCopy: "010-3433-0625",
+      departureDate: "2027/01/03",
+      departureFlight: "KE2027",
+      flightNote: "小提醒：圖中離境航班 OZ713 為韓亞合併前舊班號，機上填寫請改填大韓新班號 KE2027（另地址樓層為 4-5FL）。"
+    },
     airportGuide: {
       returnOptions: [
         {
@@ -131,8 +141,11 @@ window.TRAVEL_DATA = {
     urgentAlerts: [
       {
         title: "入境改填紙本入境卡",
-        text: "韓國 e-Arrival Card 系統維護至 1/6，涵蓋 12/31 抵達日！請隨身帶筆並抄好 Unit M Hostel 英文地址。",
-        tone: "warn"
+        text: "韓國 e-Arrival Card 系統維護至 1/6，涵蓋 12/31 抵達日！請隨身帶筆並依下方對照圖填寫。",
+        tone: "warn",
+        zoomImage: "assets/arrival-card-guide.jpg",
+        zoomLabel: "📝 點我看入境卡對照圖 🔍",
+        zoomCaption: "韓國紙本入境卡填寫對照圖（個資欄請依護照親填；離境航班建議填新班號 KE2027）"
       },
       {
         title: "12/28（一）16:00 搶金豬食堂",
