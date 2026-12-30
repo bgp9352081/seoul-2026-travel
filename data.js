@@ -524,7 +524,7 @@ window.TRAVEL_DATA = {
       fullDate: "2027/01/02",
       weekday: "六",
       title: "聖水＆漢南洞慢逛、金豬食堂與光化門夜市集",
-      summary: "聖水洞早午餐＆慢逛 → 漢南洞 Depound＆街區 → 藥水站金豬食堂 → 光化門聖誕市集",
+      summary: "聖水洞早午餐＆HAUS NOWHERE 慢逛 → 漢南洞 Depound＆AUFGLET → 藥水站金豬食堂 → 光化門聖誕市集",
       weatherTip: "白天逛街行程長且室內暖氣強，洋蔥式穿脫配好走鞋，晚上逛市集記得加圍巾手套。",
       hotelName: "Unit M Hostel Myeongdong",
       coverImage: "assets/day3-seongsu.jpg",
@@ -552,7 +552,7 @@ window.TRAVEL_DATA = {
         {
           id: "d3-s2",
           time: "11:00",
-          duration: "約 3.5 小時",
+          duration: "約 1.5 小時",
           transportMode: "walk",
           transportLabel: "步行",
           transportDetail: "吃完早午餐走出店門即為核心街區",
@@ -561,7 +561,7 @@ window.TRAVEL_DATA = {
           category: "shop",
           notes: [
             "11:00 起潮牌、香氛與快閃店陸續開門",
-            "拿掉汝矣島後可悠閒逛滿 3.5 小時加喝咖啡"
+            "先逛演武場路選品與快閃，12:30 接 HAUS NOWHERE"
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJgQD8o5OkfDUR6b0_C5FwjNk", type: "gmap" },
@@ -569,9 +569,28 @@ window.TRAVEL_DATA = {
           ]
         },
         {
+          id: "d3-s2b",
+          time: "12:30",
+          duration: "約 1.5 小時",
+          transportMode: "walk",
+          transportLabel: "步行",
+          transportDetail: "由聖水演武場路步行前往（地址：서울 성동구 뚝섬로 433，聖水站 3 號出口方向）",
+          title: "HAUS NOWHERE SEOUL（聖水）",
+          badge: "11:00–21:00 免預約",
+          category: "shop",
+          notes: [
+            "集結 Gentle Monster 藝術裝置、Tamburins 香氛與 Nudake／Nudake Teahouse 藝術甜點茶屋",
+            "免費入場免預約，逛完約 14:30 出發搭車前往漢南洞"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=HAUS%20NOWHERE%20Seoul%20433%20Ttukseom-ro%20Seongdong-gu", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4", type: "nmap" }
+          ]
+        },
+        {
           id: "d3-s3",
           time: "15:00",
-          duration: "約 1 小時 45 分",
+          duration: "約 1 小時",
           transportMode: "taxi",
           transportLabel: "計程車／地鐵",
           transportDetail: "14:30 由聖水洞搭計程車過橋約 15–20 分鐘直達，或搭地鐵至「漢江鎮站」步行",
@@ -585,6 +604,26 @@ window.TRAVEL_DATA = {
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM", type: "gmap" },
             { label: "Naver Map", url: "https://map.naver.com/p/search/드파운드%20한남%20쇼룸", type: "nmap" }
+          ]
+        },
+        {
+          id: "d3-s3b",
+          time: "16:00",
+          duration: "約 45 分鐘",
+          transportMode: "walk",
+          transportLabel: "漢南洞步行",
+          transportDetail: "逛完 Depound 於漢南洞街區步行抵達（地址：서울 용산구 이태원로54가길 20 1층）",
+          title: "AUFGLET 漢南店（아우프글렛 한남）",
+          badge: "11:30–20:30",
+          category: "food",
+          notes: [
+            "韓國可朗芙（Croffle）始祖人氣咖啡廳，最後點餐 19:30",
+            "必點招牌香草冰淇淋可朗芙配糖漿、極簡黑白工業風空間",
+            "喝完咖啡約 16:45 搭地鐵往藥水站抽金豬食堂號碼牌"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=AUFGLET%20Hannam%2020%20Itaewon-ro%2054ga-gil%20Yongsan-gu%20Seoul", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8", type: "nmap" }
           ]
         },
         {
@@ -1174,11 +1213,25 @@ window.TRAVEL_DATA = {
       day: "Day 3 · 01/02",
       title: "聖水洞 演武場路街區",
       subtitle: "紅磚倉庫咖啡廳＆潮流快閃店",
-      mustDo: "慢逛 3.5 小時＋打卡質感選品咖啡",
+      mustDo: "慢逛潮流選品＆快閃店",
       defaultImage: "assets/day3-seongsu.jpg",
       links: [
         { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJgQD8o5OkfDUR6b0_C5FwjNk", type: "gmap" },
         { label: "Naver Map", url: "https://map.naver.com/p/search/성수동%20연무장길", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-haus-nowhere",
+      type: "spot",
+      day: "Day 3 · 01/02",
+      title: "HAUS NOWHERE SEOUL（聖水）",
+      subtitle: "Gentle Monster × Tamburins × Nudake 旗艦空間",
+      mustDo: "免費逛未來感藝術裝置、試香與拍甜點茶屋",
+      defaultImage: "assets/day3-seongsu.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=HAUS%20NOWHERE%20Seoul%20433%20Ttukseom-ro%20Seongdong-gu", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4", type: "nmap" }
       ],
       checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
     },
@@ -1193,6 +1246,20 @@ window.TRAVEL_DATA = {
       links: [
         { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM", type: "gmap" },
         { label: "Naver Map", url: "https://map.naver.com/p/search/드파운드%20한남%20쇼룸", type: "nmap" }
+      ],
+      checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
+    },
+    {
+      id: "ck-aufglet-hannam",
+      type: "food",
+      day: "Day 3 · 01/02",
+      title: "AUFGLET 漢南店（아우프글렛）",
+      subtitle: "韓國可朗芙始祖極簡黑白咖啡廳",
+      mustDo: "必點香草冰淇淋可朗芙配糖漿",
+      defaultImage: "assets/spot-food.jpg",
+      links: [
+        { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=AUFGLET%20Hannam%2020%20Itaewon-ro%2054ga-gil%20Yongsan-gu%20Seoul", type: "gmap" },
+        { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8", type: "nmap" }
       ],
       checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
     },
