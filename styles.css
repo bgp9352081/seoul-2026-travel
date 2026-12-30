@@ -110,6 +110,9 @@ body[data-theme="showa"] {
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -121,6 +124,9 @@ body {
   background-size: 22px 22px;
   line-height: 1.62;
   overflow-x: hidden;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
   padding-bottom: 48px;
 }
 
@@ -140,9 +146,15 @@ button, input, select, textarea { font-family: inherit; color: inherit; }
 
 /* ---------- App Shell ---------- */
 .app-container {
+  width: 100%;
   max-width: 1080px;
   margin: 0 auto;
   padding: 0 18px 40px;
+  overflow-x: clip;
+}
+main, .tab-panel {
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* ---------- Top Utility Bar ---------- */
@@ -228,6 +240,9 @@ button, input, select, textarea { font-family: inherit; color: inherit; }
 /* ---------- Hero Banner ---------- */
 .hero-card {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   background: var(--bg-card);
   border: 2.5px solid var(--border);
   border-radius: 26px;
@@ -499,6 +514,8 @@ button, input, select, textarea { font-family: inherit; color: inherit; }
 
 .card {
   position: relative;
+  min-width: 0;
+  max-width: 100%;
   background: var(--bg-card);
   border: 2px solid var(--border);
   border-radius: 22px;
@@ -929,6 +946,9 @@ table.data-table {
 .day-switcher {
   display: flex;
   gap: 8px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   overflow-x: auto;
   padding-bottom: 6px;
   margin-bottom: 16px;
@@ -957,6 +977,9 @@ table.data-table {
 
 .day-hero {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   background: var(--bg-card);
@@ -966,7 +989,7 @@ table.data-table {
   box-shadow: 5px 5px 0 var(--shadow-solid);
   margin-bottom: 22px;
 }
-.day-hero-body { padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.day-hero-body { padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; justify-content: center; min-width: 0; }
 .day-hero-body h3 { margin: 0; font-size: 1.32rem; line-height: 1.3; }
 .day-hero-summary { margin: 0; font-size: 0.88rem; color: var(--ink-soft); }
 .day-tip-box {
@@ -1025,6 +1048,9 @@ table.data-table {
 .timeline-item.done .stop-card { opacity: 0.78; background: var(--bg-tint); }
 
 .stop-card {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   background: var(--bg-card);
   border: 2px solid var(--border);
   border-radius: 20px;
@@ -1101,11 +1127,16 @@ table.data-table {
   padding-top: 10px;
   border-top: 1.5px dashed var(--border-soft);
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   align-items: center;
+  min-width: 0;
 }
 .stop-memo input {
-  flex: 1;
+  flex: 1 1 160px;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
   padding: 6px 10px;
   border-radius: 10px;
   border: 1.5px dashed var(--border-soft);
@@ -1177,6 +1208,8 @@ table.data-table {
 /* ---------- Tab 5: Packing & Todo Checklists ---------- */
 .subtabs {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   gap: 6px;
   padding: 5px;
   background: var(--bg-card);
@@ -1557,6 +1590,13 @@ table.data-table {
     grid-template-columns: 1fr;
   }
   .day-hero-art { border-left: none; border-top: 2px dashed var(--border-soft); max-height: 200px; }
+  .day-hero-body { padding: 16px; }
+  .day-pill { min-width: 96px; padding: 8px 10px; }
+  .card { padding: 15px 14px; }
+  .timeline { padding-left: 20px; }
+  .timeline::before { left: 7px; }
+  .timeline-dot { left: -20px; width: 14px; height: 14px; top: 18px; }
+  .stop-card { padding: 13px 14px; }
   .hotel-hours { grid-template-columns: 1fr; }
   .polaroid, .polaroid:nth-child(even), .polaroid:nth-child(odd) { transform: none; }
   .form-grid { grid-template-columns: 1fr; }
@@ -1699,4 +1739,15 @@ table.data-table {
 }
 @media (max-width: 768px) {
   .route-detail-strip { flex-direction: column; align-items: stretch; }
+  .route-map-top .subtabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    border-radius: 18px;
+  }
+  .route-map-top .subtab-btn {
+    font-size: 0.78rem;
+    padding: 7px 6px;
+    text-align: center;
+  }
 }
