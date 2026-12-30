@@ -255,13 +255,15 @@ window.TRAVEL_DATA = {
           duration: "約 45 分鐘",
           transportMode: "walk",
           transportLabel: "步行",
-          transportDetail: "從明洞旅宿步行前往",
+          transportDetail: "由 Noon Square 步行約 3 分鐘前往明洞樂天百貨本館",
           title: "明洞樂天百貨聖誕村",
           badge: "必拍景點",
           category: "spot",
           notes: [
             "必拍外牆華麗燈飾與冬季聖誕村造景",
-            "順便先勘查晚間樂天 Young Plaza 跨年場地"
+            "順便先勘查晚間樂天 Young Plaza 跨年場地",
+            "順路可至本館 1F 機台憑護照＋可收信 Email 免費領「LOTTE Tourist Membership × CHECK IN SEOUL」螺鈿卡（1/1 百貨公休，趁 12/31 領最順路）",
+            "領卡時確認卡背是否有 T-money／EZL 交通卡標誌（部分純會員版無交通卡功能）；可享樂天體系折扣，但刷卡仍以高回饋信用卡優先"
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
