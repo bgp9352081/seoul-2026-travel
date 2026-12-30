@@ -163,7 +163,7 @@ window.TRAVEL_DATA = {
       fullDate: "2026/12/31",
       weekday: "四",
       title: "明洞聖誕燈飾、韓牛與樂天跨年煙火",
-      summary: "仁川 T2 → AREX 直達車 → 首爾站轉明洞旅宿 → 樂天＆新世界聖誕巡禮 → 韓食王妃家 → 樂天 Young Plaza 跨年",
+      summary: "仁川 T2 → AREX 直達車 → 明洞旅宿 → Noon Square 領購物季優惠券 → 樂天＆新世界聖誕巡禮 → 韓食王妃家 → 樂天 Young Plaza 跨年",
       weatherTip: "跨年夜近 -10°C 且明洞有大規模人車管制，先備齊防寒裝備並記好回旅宿替代路線。",
       hotelName: "Unit M Hostel Myeongdong",
       coverImage: "assets/day1-myeongdong.jpg",
@@ -212,7 +212,7 @@ window.TRAVEL_DATA = {
         {
           id: "d1-s3",
           time: "17:15",
-          duration: "約 1 小時",
+          duration: "約 45 分鐘",
           transportMode: "subway",
           transportLabel: "地鐵 4 號線／公車",
           transportDetail: "16:36 抵首爾站後轉地鐵 4 號線至明洞站（或 152 公車）步行抵達，總程約 30–40 分鐘",
@@ -226,6 +226,27 @@ window.TRAVEL_DATA = {
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJl5nBywGjfDURso6FxTdIcfY", type: "gmap" },
             { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동3길%2012", type: "nmap" }
+          ]
+        },
+        {
+          id: "d1-s3b",
+          time: "18:00",
+          duration: "約 10–15 分鐘",
+          transportMode: "walk",
+          transportLabel: "步行 1–2 分鐘",
+          transportDetail: "由 Unit M Hostel 出門隔壁街口即達明洞 Noon Square 1 樓大廳（서울 중구 명동길 14）",
+          title: "明洞 Noon Square 1F — Korea Grand Sale 領券",
+          badge: "11:00–20:00 免費領券",
+          category: "shop",
+          notes: [
+            "活動期間 2026/12/23–2027/02/13，外國旅客限定（務必隨身帶護照！）",
+            "先免費領取韓國購物季優惠券包（Olive Young、免稅店等折價券，依現場發放為準）",
+            "明洞消費滿 ₩50,000 記得保留紙本收據，11:00–20:00 可回 Welcome Center 換獎勵＆幸運抽獎"
+          ],
+          links: [
+            { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=Noon%20Square%2014%20Myeongdong-gil%20Jung-gu%20Seoul", type: "gmap" },
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%20%EB%88%88%EC%8A%A4%ED%80%98%EC%96%B4", type: "nmap" },
+            { label: "活動官網", url: "https://en.koreagrandsale.co.kr/", type: "ticket" }
           ]
         },
         {
