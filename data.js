@@ -1322,7 +1322,7 @@ window.TRAVEL_DATA = {
       landmarks: [
         { x: 590, y: 26, text: "🚇 聖水站 3/4 號出口", anchor: "end" },
         { x: 645, y: 128, text: "東 →", anchor: "end" },
-        { x: 26, y: 128, text: "← 西", anchor: "start" }
+        { x: 26, y: 98, text: "← 西", anchor: "start" }
       ],
       stops: [
         {
@@ -1391,7 +1391,7 @@ window.TRAVEL_DATA = {
           addr: "서울 성동구 뚝섬로 433",
           desc: "Gentle Monster × Tamburins × Nudake 未來感空間，免費免預約。",
           next: "14:30 🚕 計程車 15 分 → 漢南洞",
-          labelPos: [92, 134], anchor: "middle",
+          labelPos: [98, 138], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=HAUS%20NOWHERE%20Seoul%20433%20Ttukseom-ro%20Seongdong-gu",
           nmap: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4"
         }
