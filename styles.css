@@ -1751,3 +1751,142 @@ table.data-table {
     text-align: center;
   }
 }
+
+/* ---------- Credit Card Guide ---------- */
+.cc-summary {
+  margin: 0 0 12px;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  background: var(--accent-soft);
+  border: 1.6px dashed var(--border);
+  border-radius: 14px;
+  padding: 9px 12px;
+}
+.cc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cc-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 12px 13px;
+  background: var(--bg-tint);
+  border: 1.8px solid var(--border-soft);
+  border-radius: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+.cc-row.tone-primary {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+.cc-row.tone-accent {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.cc-row.tone-secondary {
+  background: var(--secondary-soft);
+  border-color: var(--secondary);
+}
+.cc-rank {
+  flex-shrink: 0;
+  min-width: 58px;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-card);
+  font-size: 0.74rem;
+  font-weight: 900;
+  color: var(--ink);
+}
+.cc-row.tone-primary .cc-rank {
+  background: var(--primary);
+  color: #FFFDF8;
+}
+.cc-row.tone-secondary .cc-rank {
+  background: var(--secondary);
+  color: #FFFDF8;
+}
+.cc-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.cc-name {
+  font-weight: 900;
+  font-size: 0.96rem;
+  color: var(--ink);
+  word-break: break-word;
+}
+.cc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.cc-reward {
+  color: var(--primary);
+}
+.cc-cap {
+  color: var(--ink-muted);
+}
+.cc-scene {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.cc-tip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+.cc-tip-card {
+  background: var(--bg-card);
+  border: 1.8px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+.cc-tip-card h4 {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+.cc-tip-card ul {
+  margin: 0;
+  padding-left: 17px;
+  font-size: 0.81rem;
+  color: var(--ink-soft);
+}
+.cc-tip-card li { margin-bottom: 4px; }
+.cc-precheck {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: var(--secondary-soft);
+  border: 1.8px dashed var(--secondary);
+  border-radius: 16px;
+  font-size: 0.82rem;
+}
+.cc-precheck h4 {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+  color: var(--secondary);
+}
+.cc-precheck-item {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+.cc-precheck-item:last-child { margin-bottom: 0; }
+@media (max-width: 768px) {
+  .cc-tip-grid { grid-template-columns: 1fr; }
+  .cc-row { flex-direction: column; gap: 6px; padding: 11px 12px; }
+  .cc-rank { min-width: 0; }
+}

@@ -1002,7 +1002,7 @@ window.TRAVEL_DATA = {
     { id: "pk-12", category: "證件與支付", text: "護照（效期滿 6 個月以上）", assignee: "共同", checked: false, note: "台灣免申請 K-ETA", updatedAt: 1000 },
     { id: "pk-13", category: "證件與支付", text: "原子筆（填寫紙本入境卡用）", assignee: "共同", checked: false, note: "e-Arrival 維護至 1/6，必帶！", updatedAt: 1000 },
     { id: "pk-14", category: "證件與支付", text: "離線電子機票、訂房單＆AREX QR 車票", assignee: "共同", checked: false, note: "3C／3D 各掃一張存手機相簿", updatedAt: 1000 },
-    { id: "pk-15", category: "證件與支付", text: "海外高回饋信用卡", assignee: "共同", checked: false, note: "百貨、餐廳、咖啡廳多支援刷卡", updatedAt: 1000 },
+    { id: "pk-15", category: "證件與支付", text: "海外高回饋信用卡", assignee: "共同", checked: false, note: "必帶實體：永豐幣倍、永豐大戶、玉山 Unicard；手機綁好：SPORT、台新 Richart", updatedAt: 1000 },
     { id: "pk-16", category: "證件與支付", text: "適量韓元現金", assignee: "共同", checked: false, note: "鐘路三街布帳馬車＆聖誕市集攤位", updatedAt: 1000 },
     { id: "pk-17", category: "證件與支付", text: "T-Money／WOWPASS 交通卡", assignee: "共同", checked: false, note: "若無可抵首爾站／仁川機場購買儲值", updatedAt: 1000 },
     // 退稅與隨身小物
@@ -1030,8 +1030,95 @@ window.TRAVEL_DATA = {
     { id: "td-11", category: "訂位與候位準備", text: "出發前上 Naver Map 確認元旦 1/1 營業狀態（Artist Bakery、味贊王、麵首爾）＆陵洞水芹菜週六開門時間", checked: false, links: [], updatedAt: 1000 },
     // 換匯與支付
     { id: "td-12", category: "換匯與支付", text: "準備海外回饋信用卡、適量韓元現鈔（布帳馬車／市集攤位用）與交通卡（T-Money／WOWPASS）", checked: false, links: [], updatedAt: 1000 },
-    { id: "td-13", category: "換匯與支付", text: "起飛前 24 小時線上報到，再次確認仁川機場航廈（T2）", checked: false, links: [], updatedAt: 1000 }
+    { id: "td-13", category: "換匯與支付", text: "起飛前 24 小時線上報到，再次確認仁川機場航廈（T2）", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-14", category: "換匯與支付", text: "【永豐】確認幣倍卡已設「臺外幣自扣＋電子帳單」、大戶卡已設「DAWHO 自扣＋電子帳單」，結帳一律選韓元（KRW）", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-15", category: "換匯與支付", text: "【玉山】確認 Unicard 為 UP 選方案，已開啟帳單 e 化＋玉山台幣自扣（拿滿 1% 基本＋3.5% 加碼）", checked: false, links: [], updatedAt: 1000 },
+    { id: "td-16", category: "換匯與支付", text: "【台新】若要去大創／GS25 用台新 Pay+，當天記得在 Richart Life App 切「Pay 著刷」（台灣 23:59 為界，一天限切一次）", checked: false, links: [], updatedAt: 1000 }
   ],
+
+  CREDIT_CARD_GUIDE: {
+    title: "韓國出國實戰刷卡懶人表",
+    summary: "大戶等級解鎖幣倍卡 6% 資格，加上 Unicard UP 選（4.5%）坐鎮大額消費，整趟韓國消費最低都有 4.5% 起跳（扣 1.5% 手續費後實賺 3%～4.5%）。",
+    cards: [
+      {
+        rank: "順位 1",
+        name: "永豐幣倍卡",
+        reward: "6%（實賺 4.5%）",
+        cap: "NT$20,000（帳單週期）",
+        scene: "無腦第一順位，所有韓國實體消費先刷這張",
+        tone: "primary"
+      },
+      {
+        rank: "特攻",
+        name: "台新 Richart 卡（綁台新 Pay+）",
+        reward: "3.8% 免手續費（實賺 3.8%，等效 5.3%）",
+        cap: "近似無上限",
+        scene: "逛 GS25、DAISO（大創）切「Pay 著刷」掃碼最划算",
+        tone: "accent"
+      },
+      {
+        rank: "順位 2",
+        name: "永豐 SPORT 卡（綁手機感應）",
+        reward: "5%（實賺 3.5%）",
+        cap: "NT$5,000（日曆月）",
+        scene: "限 Apple / Google / Samsung Pay，滿 5 千立刻收手",
+        tone: "secondary"
+      },
+      {
+        rank: "順位 3A",
+        name: "永豐大戶卡",
+        reward: "4.5% 現金（實賺 3.0%）",
+        cap: "NT$16,000（帳單週期）",
+        scene: "線上外幣消費（WOWPASS 儲值、叫車 App）與想拿純現金的消費",
+        tone: "muted"
+      },
+      {
+        rank: "順位 3B",
+        name: "玉山 Unicard（UP 選）",
+        reward: "4.5% 點數（實賺 3.0%）",
+        cap: "NT$142,857（日曆月）",
+        scene: "大額實體主力（百貨、免稅店、醫美、飯店尾款、Olive Young）",
+        tone: "muted"
+      }
+    ],
+    keyTips: [
+      {
+        title: "1. SPORT 卡刷到 NT$5,000 就直接停手",
+        bullets: [
+          "超過 NT$5,000 後會掉到 4%，手上有 4.5% 的大戶卡跟 Unicard UP 選，千萬別刷到 5,001～10,000 區間。",
+          "跨月加分題：算日曆月，12/31 前與 1/1 後各有 NT$5,000（5%）額度；但記得 1 月底前把當月運動量（1 萬大卡或 10 次畫圈）補滿，才拿得到 1 月 1% 運動加碼。"
+        ]
+      },
+      {
+        title: "2. 同為 4.5%：「大戶卡」跟「Unicard」分開刷",
+        bullets: [
+          "線上外幣交給永豐大戶卡：Unicard UP 選 4.5% 僅限韓國實體商店，海外線上扣款（WOWPASS 儲值、Kakao T／Uber、韓國網站訂票）刷 Unicard 只剩 1%，大戶卡照給 4.5% 現金回饋。",
+          "實體大額交給玉山 Unicard UP 選：上限高達 14.2 萬不怕爆額度；回饋為玉山 e point（效期 1 年、帳單折抵上限 30%）且逐筆四捨五入，極小筆消費（台幣幾十元）建議交給大戶或 SPORT 卡。",
+          "提醒：大戶卡 NT$16,000 為國內外一般消費共用帳單週期，出國前先看一下這期台灣已刷多少。"
+        ]
+      },
+      {
+        title: "3. 2026/12/31 當天限定彩蛋（台北富邦 J 卡）",
+        bullets: [
+          "若有登錄 Q4 活動，12/31 單筆滿 NT$1,000 實體消費可先刷 J 卡拿 6%，幫幣倍卡省額度留給 1/1 之後用。",
+          "2027/1/1 00:00 起在富邦公告新活動前，J 卡先收起來改照上面順序刷。"
+        ]
+      },
+      {
+        title: "4. 精簡帶卡建議（不用全帶出門）",
+        bullets: [
+          "必帶實體卡（3 張）：永豐幣倍卡、永豐大戶卡、玉山 Unicard（若 12/31 有消費且已登錄，多帶富邦 J 卡）。",
+          "手機綁好即可：永豐 SPORT 卡（Apple/Google/Samsung Pay）、台新 Richart 卡（台新 Pay+ 逛大創／GS25 用）。",
+          "放家裡：聯邦 LINE Bank 卡（2.5%）、國泰 CUBE 卡（3%～3.3%）。確認帶的 3 張實體卡涵蓋 Visa＋Mastercard（或 JCB）即可。"
+        ]
+      }
+    ],
+    preCheck: [
+      { bank: "永豐", text: "確認幣倍卡已設「臺外幣自扣＋電子帳單」、大戶卡已設「DAWHO 自扣＋電子帳單」，且結帳一律選韓元（KRW）。" },
+      { bank: "玉山", text: "確認是 UP 選方案，並有開啟帳單 e 化＋玉山台幣自扣（才拿滿 1% 基本＋3.5% 加碼）。" },
+      { bank: "台新", text: "若要去大創／GS25 用台新 Pay+，當天記得在 Richart Life App 切「Pay 著刷」（台灣時間 23:59 為界，一天限切一次）。" }
+    ]
+  },
 
   DEFAULT_CHECKINS: [
     // Day 1 Spots & Food

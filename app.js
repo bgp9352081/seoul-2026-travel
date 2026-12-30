@@ -785,9 +785,21 @@
           </table>
         </div>
       </div>
+
+      ${DATA.CREDIT_CARD_GUIDE ? `
+        <div class="section-head" id="ccGuideSection">
+          <h2>💳 韓國實戰刷卡懶人包</h2>
+          <button class="btn btn-sm" id="openCardsFromSum" type="button">彈窗速查 ↗</button>
+        </div>
+        <div class="card">
+          ${renderCreditCardGuideHtml(false)}
+        </div>
+      ` : ""}
     `;
 
     panel.querySelector("#gotoExpensesBtn").addEventListener("click", () => switchTab("expenses"));
+    const openCardsFromSum = panel.querySelector("#openCardsFromSum");
+    if (openCardsFromSum) openCardsFromSum.addEventListener("click", openCardsModal);
     ["KRW", "USD", "JPY"].forEach((cur) => {
       panel.querySelector(`#rate${cur}`).addEventListener("change", (e) => {
         const val = parseFloat(e.target.value);
@@ -1223,7 +1235,10 @@
     panel.innerHTML = `
       <div class="section-head">
         <h2>${editing ? "✏️ 編輯花費紀錄" : "💰 新增一筆花費"}</h2>
-        <button class="btn btn-sm" id="exportCsvBtn" type="button">📥 匯出 CSV</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-sm" id="expCardsBtn" type="button">💳 刷卡順序</button>
+          <button class="btn btn-sm" id="exportCsvBtn" type="button">📥 匯出 CSV</button>
+        </div>
       </div>
       <div class="card">
         <form id="expenseForm" class="form-grid">
@@ -1278,7 +1293,7 @@
           </div>
           <div class="form-field span-2">
             <label>備註</label>
-            <input type="text" name="note" placeholder="刷哪張卡、現金、退稅提醒等" value="${esc(editing ? editing.note || "" : "")}">
+            <input type="text" name="note" placeholder="刷哪張卡（幣倍／台新Pay+／SPORT／大戶／Unicard）、現金、退稅提醒等" value="${esc(editing ? editing.note || "" : "")}">
           </div>
           <div class="form-field span-4" style="flex-direction:row;justify-content:flex-end;gap:8px;">
             ${editing ? `<button type="button" class="btn" id="cancelEditExp">取消編輯</button>` : ""}
@@ -1442,6 +1457,9 @@
         }
       });
     });
+
+    const expCardsBtn = panel.querySelector("#expCardsBtn");
+    if (expCardsBtn) expCardsBtn.addEventListener("click", openCardsModal);
 
     panel.querySelector("#exportCsvBtn").addEventListener("click", () => {
       const header = ["日期", "項目", "分類", "金額", "幣別", "折合TWD", "付款人", "分攤", "狀態", "備註"];
@@ -2069,6 +2087,52 @@
     });
   }
 
+  function renderCreditCardGuideHtml(compact) {
+    const g = DATA.CREDIT_CARD_GUIDE;
+    if (!g) return "";
+    const cardsHtml = g.cards.map((c) => `
+      <div class="cc-row tone-${esc(c.tone || "muted")}">
+        <span class="cc-rank">${esc(c.rank)}</span>
+        <div class="cc-body">
+          <div class="cc-name">${esc(c.name)}</div>
+          <div class="cc-meta">
+            <span class="cc-reward">✨ ${esc(c.reward)}</span>
+            <span class="cc-cap">｜上限：${esc(c.cap)}</span>
+          </div>
+          <div class="cc-scene">${esc(c.scene)}</div>
+        </div>
+      </div>
+    `).join("");
+
+    const tipsHtml = g.keyTips.map((t) => `
+      <div class="cc-tip-card">
+        <h4>${esc(t.title)}</h4>
+        <ul>${t.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
+      </div>
+    `).join("");
+
+    const preHtml = g.preCheck.map((p) => `
+      <div class="cc-precheck-item">
+        <span class="badge badge-ok" style="flex-shrink:0;">${esc(p.bank)}</span>
+        <span>${esc(p.text)}</span>
+      </div>
+    `).join("");
+
+    return `
+      <p class="cc-summary">💡 ${esc(g.summary)}</p>
+      <div class="cc-list">${cardsHtml}</div>
+      <div class="cc-tip-grid" style="${compact ? "grid-template-columns:1fr;" : ""}">${tipsHtml}</div>
+      <div class="cc-precheck">
+        <h4>✅ 出發前快速確認清單（已同步加入「行李準備 → 行前待辦」）</h4>
+        ${preHtml}
+      </div>
+    `;
+  }
+
+  function openCardsModal() {
+    openModal("💳 韓國實戰刷卡順序速查", renderCreditCardGuideHtml(true));
+  }
+
   /* ---------- Bootstrap ---------- */
   function init() {
     applyTheme(Sync.state.theme);
@@ -2096,6 +2160,8 @@
     // Top bar modals
     document.getElementById("syncBtn").addEventListener("click", openSyncModal);
     document.getElementById("travelersBtn").addEventListener("click", openTravelersModal);
+    const cardsBtn = document.getElementById("cardsBtn");
+    if (cardsBtn) cardsBtn.addEventListener("click", openCardsModal);
 
     // Modal & lightbox close
     document.getElementById("modalClose").addEventListener("click", closeModal);
