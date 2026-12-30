@@ -19,7 +19,9 @@
     editingTodoId: null,
     unlockedArex: null,
     arexEncCache: null,
-    arexError: ""
+    arexError: "",
+    shoppingArea: "seongsu",
+    shoppingStopId: "s6"
   };
 
   try {
@@ -932,6 +934,8 @@
         </div>
       ` : "";
 
+      const shoppingMapHtml = day.id === "day3" && DATA.SHOPPING_ROUTES ? renderShoppingRouteSection() : "";
+
       bodyHtml = `
         <div class="day-hero card-tape">
           <div class="day-hero-body">
@@ -953,11 +957,15 @@
           <button class="btn btn-sm btn-primary" id="addStopBtn" type="button">＋ 新增當日行程</button>
         </div>
         <div class="timeline">${timelineHtml}</div>
+        ${shoppingMapHtml}
         ${backupsHtml}
       `;
     }
 
     panel.innerHTML = switcherHtml + bodyHtml;
+    if (UI.activeDayId === "day3" && DATA.SHOPPING_ROUTES) {
+      bindShoppingRouteEvents(panel);
+    }
 
     panel.querySelectorAll("[data-day]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -997,6 +1005,123 @@
     });
     const addBtn = panel.querySelector("#addStopBtn");
     if (addBtn) addBtn.addEventListener("click", () => openAddStopModal(UI.activeDayId));
+  }
+
+  function renderShoppingRouteSection() {
+    const routes = DATA.SHOPPING_ROUTES;
+    const area = routes[UI.shoppingArea] || routes.seongsu;
+    const selected = area.stops.find((s) => s.id === UI.shoppingStopId) || area.stops[0];
+
+    const roadsSvg = area.roads.map((r) => `
+      <path d="${esc(r.d)}" fill="none" stroke="var(--border-soft)" stroke-width="14" stroke-linecap="round" opacity="0.55"></path>
+      ${r.label ? `<text x="${r.lx}" y="${r.ly}" text-anchor="middle" fill="var(--ink-muted)" font-size="12" font-weight="700">${esc(r.label)}</text>` : ""}
+    `).join("");
+
+    const landmarksSvg = area.landmarks.map((lm) => `
+      <text x="${lm.x}" y="${lm.y}" text-anchor="${lm.anchor}" fill="var(--ink-soft)" font-size="12" font-weight="700">${esc(lm.text)}</text>
+    `).join("");
+
+    const pts = area.stops.map((s) => `${s.x},${s.y}`).join(" ");
+    const pinsSvg = area.stops.map((s) => {
+      const isSel = s.id === selected.id;
+      return `
+        <g class="route-pin ${isSel ? "selected" : ""}" data-route-stop="${esc(s.id)}" role="button" tabindex="0" aria-label="${esc(s.title)}">
+          ${isSel ? `<circle cx="${s.x}" cy="${s.y}" r="21" fill="var(--accent)" opacity="0.32"></circle>` : ""}
+          <circle cx="${s.x}" cy="${s.y}" r="${s.scheduled ? 15 : 13}" fill="${s.scheduled ? "var(--accent)" : "var(--primary)"}" stroke="var(--bg-card)" stroke-width="2.5"></circle>
+          <text x="${s.x}" y="${s.y + 4.5}" text-anchor="middle" fill="#FFFDF8" font-size="12" font-weight="900">${esc(s.badge)}</text>
+          <text x="${s.labelPos[0]}" y="${s.labelPos[1]}" text-anchor="${s.anchor}" fill="${isSel ? "var(--ink)" : "var(--ink-soft)"}" font-size="12" font-weight="${isSel ? 900 : 700}">${esc(s.short)}</text>
+        </g>
+      `;
+    }).join("");
+
+    const chipsHtml = area.stops.map((s) => `
+      <button class="route-store-chip ${s.id === selected.id ? "active" : ""} ${s.scheduled ? "scheduled" : ""}" data-route-stop="${esc(s.id)}" type="button">
+        <span>${esc(s.badge)}</span><span>${esc(s.short)}</span>
+      </button>
+    `).join("");
+
+    return `
+      <div class="section-head">
+        <h2>🗺️ 聖水洞 ＆ 漢南洞 不走回頭路逛街路線圖</h2>
+        <span class="section-note">點擊地圖節點或店名查看地址與導航</span>
+      </div>
+      <div class="card route-map-card">
+        <div class="route-map-top">
+          <div class="subtabs" style="margin:0;">
+            <button class="subtab-btn ${UI.shoppingArea === "seongsu" ? "active" : ""}" data-route-area="seongsu" type="button">${esc(routes.seongsu.tabLabel)}</button>
+            <button class="subtab-btn ${UI.shoppingArea === "hannam" ? "active" : ""}" data-route-area="hannam" type="button">${esc(routes.hannam.tabLabel)}</button>
+          </div>
+          <div class="route-legend">
+            <span><span class="route-legend-dot scheduled"></span>行程必去</span>
+            <span><span class="route-legend-dot extra"></span>順路推薦</span>
+          </div>
+        </div>
+
+        <p class="route-map-sub"><strong>動線規劃：</strong>${esc(area.subtitle)}<br>💡 ${esc(area.tip)}</p>
+
+        <div class="route-map-svg-wrap">
+          <svg viewBox="0 0 680 236" role="img" aria-label="${esc(area.tabLabel)} 互動路線圖">
+            ${roadsSvg}
+            ${landmarksSvg}
+            <polyline points="${pts}" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="route-dash-flow" opacity="0.88"></polyline>
+            ${pinsSvg}
+          </svg>
+        </div>
+
+        <div class="route-store-list">${chipsHtml}</div>
+
+        <div class="route-detail-strip">
+          <div class="route-detail-info">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
+              <span class="badge ${selected.scheduled ? "badge-warn" : "badge-ok"}">${esc(selected.badge)} · ${esc(selected.tag)}</span>
+              <strong style="font-size:1rem;">${esc(selected.title)}</strong>
+              <span style="font-size:0.78rem;color:var(--ink-muted);">｜${esc(selected.next)}</span>
+            </div>
+            <div style="color:var(--ink-soft);">${esc(selected.desc)}</div>
+            <div class="route-addr-row">
+              <span class="route-addr-code">${esc(selected.addr)}</span>
+              <button class="btn btn-sm" data-route-copy="${esc(selected.addr)}" type="button">📋 複製地址</button>
+            </div>
+          </div>
+          <div class="chip-row" style="margin:0;">
+            <a class="chip-link type-nmap" href="${esc(selected.nmap)}" target="_blank" rel="noopener">🟢 Naver Map ↗</a>
+            <a class="chip-link type-gmap" href="${esc(selected.gmap)}" target="_blank" rel="noopener">📍 Google Map ↗</a>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function bindShoppingRouteEvents(panel) {
+    panel.querySelectorAll("[data-route-area]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextArea = btn.dataset.routeArea;
+        if (nextArea === UI.shoppingArea) return;
+        UI.shoppingArea = nextArea;
+        UI.shoppingStopId = nextArea === "seongsu" ? "s6" : "h4";
+        renderTabItinerary();
+      });
+    });
+    panel.querySelectorAll("[data-route-stop]").forEach((el) => {
+      const pick = () => {
+        UI.shoppingStopId = el.dataset.routeStop;
+        renderTabItinerary();
+      };
+      el.addEventListener("click", pick);
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); }
+      });
+    });
+    panel.querySelectorAll("[data-route-copy]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const txt = btn.dataset.routeCopy;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(() => showToast("已複製韓文地址！"));
+        } else {
+          showToast("請長按地址手動複製");
+        }
+      });
+    });
   }
 
   function openAddStopModal(dayId) {

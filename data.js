@@ -1306,5 +1306,183 @@ window.TRAVEL_DATA = {
       ],
       checkedIn: false, checkedInAt: null, rating: 0, memo: "", photos: [], updatedAt: 1000
     }
-  ]
+  ],
+
+  SHOPPING_ROUTES: {
+    seongsu: {
+      id: "seongsu",
+      tabLabel: "🛍️ 聖水洞路線 (11:00–14:30)",
+      subtitle: "東 → 西 → 西南不走回頭路｜逛完 HAUS NOWHERE 門口直接叫計程車過橋往漢南洞",
+      tip: "多數店家 11:00–12:00 才開門；若 Olive Young N 怕提重，可先記好清單或改回明洞買。",
+      roads: [
+        { d: "M 20 112 L 660 112", label: "演武場路 연무장길", lx: 340, ly: 32 },
+        { d: "M 20 198 L 660 198", label: "纛島路 뚝섬로（往漢南大橋）", lx: 185, ly: 222 },
+        { d: "M 580 18 L 580 220", label: "", lx: 0, ly: 0 }
+      ],
+      landmarks: [
+        { x: 590, y: 26, text: "🚇 聖水站 3/4 號出口", anchor: "end" },
+        { x: 645, y: 128, text: "東 →", anchor: "end" },
+        { x: 26, y: 128, text: "← 西", anchor: "start" }
+      ],
+      stops: [
+        {
+          id: "s0", badge: "起", short: "陵洞水芹菜", x: 565, y: 88, scheduled: true,
+          title: "陵洞水芹菜 聖水店", tag: "09:30 早午餐",
+          addr: "서울 성동구 연무장길 42",
+          desc: "米其林必比登水芹牛骨湯，吃完出門就是逛街起點。",
+          next: "步行 2 分 → Olive Young N",
+          labelPos: [565, 62], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8%2042",
+          nmap: "https://map.naver.com/p/search/%EB%8A%A5%EB%8F%99%EB%AF%B8%EB%82%98%EB%A6%AC%20%EC%84%B1%EC%88%98%EC%A0%90"
+        },
+        {
+          id: "s1", badge: "1", short: "Olive Young N", x: 495, y: 152, scheduled: false,
+          title: "Olive Young N 聖水", tag: "美妝旗艦",
+          addr: "서울 성동구 연무장7길 13",
+          desc: "全韓最大規模 Olive Young 旗艦店（怕提重可改回程再買）。",
+          next: "步行 3 分 → Stand Oil",
+          labelPos: [495, 180], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81N%20%EC%84%B1%EC%88%98",
+          nmap: "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81N%20%EC%84%B1%EC%88%98"
+        },
+        {
+          id: "s2", badge: "2", short: "Stand Oil", x: 432, y: 84, scheduled: false,
+          title: "Stand Oil 聖水旗艦", tag: "人氣包款",
+          addr: "서울 성동구 연무장11길 19",
+          desc: "平價質感肩背包、保齡球包與吊飾，現場試背最準。",
+          next: "步行 3 分 → fwee Agit",
+          labelPos: [432, 58], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=Stand%20Oil%20Seongsu%20Seoul",
+          nmap: "https://map.naver.com/p/search/%EC%8A%A4%ED%83%A0%EB%93%9C%EC%98%A4%EC%9D%BC%20%EC%84%B1%EC%88%98"
+        },
+        {
+          id: "s3", badge: "3", short: "fwee Agit", x: 352, y: 158, scheduled: false,
+          title: "fwee Agit Seongsu", tag: "唇頰彩＋吊飾",
+          addr: "서울 성동구 성수이로7가길 10",
+          desc: "爆紅布丁膏，滿額可自選超可愛鑰匙圈吊飾。",
+          next: "步行 3 分 → Point of View",
+          labelPos: [352, 186], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=fwee%20Agit%20Seongsu",
+          nmap: "https://map.naver.com/p/search/%ED%93%8C%20%EC%95%84%EC%A7%80%ED%8A%B8%20%EC%84%B1%EC%88%98"
+        },
+        {
+          id: "s4", badge: "4", short: "Point of View", x: 274, y: 88, scheduled: false,
+          title: "Point of View", tag: "文具選品控",
+          addr: "서울 성동구 연무장길 18",
+          desc: "3 層樓歐風復古文具、手帳與質感擺件選品店。",
+          next: "步行 4 分 → TAMBURINS",
+          labelPos: [274, 62], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=Point%20of%20View%20Seongsu%20Seoul",
+          nmap: "https://map.naver.com/p/search/%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%98%A4%EB%B8%8C%EB%B7%B0%20%EC%84%B1%EC%88%98"
+        },
+        {
+          id: "s5", badge: "5", short: "TAMBURINS", x: 194, y: 146, scheduled: false,
+          title: "TAMBURINS ＆ Dior", tag: "香氛＋建築",
+          addr: "서울 성동구 연무장5길 8",
+          desc: "廢墟風旗艦試香＆護手霜，順拍旁邊 Dior 聖水玻璃屋。",
+          next: "步行 10 分 → HAUS NOWHERE",
+          labelPos: [194, 174], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=TAMBURINS%20Seongsu%20Flagship",
+          nmap: "https://map.naver.com/p/search/%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%EC%84%B1%EC%88%98"
+        },
+        {
+          id: "s6", badge: "★", short: "HAUS NOWHERE", x: 88, y: 162, scheduled: true,
+          title: "HAUS NOWHERE SEOUL", tag: "12:30 必逛",
+          addr: "서울 성동구 뚝섬로 433",
+          desc: "Gentle Monster × Tamburins × Nudake 未來感空間，免費免預約。",
+          next: "14:30 🚕 計程車 15 分 → 漢南洞",
+          labelPos: [92, 134], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=HAUS%20NOWHERE%20Seoul%20433%20Ttukseom-ro%20Seongdong-gu",
+          nmap: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4"
+        }
+      ]
+    },
+    hannam: {
+      id: "hannam",
+      tabLabel: "👗 漢南洞路線 (15:00–16:45)",
+      subtitle: "高點 → 下坡順逛省腳力不爬坡｜喝完 AUFGLET 走去漢江鎮站搭往金豬食堂",
+      tip: "計程車請司機直接停在高點「梨泰院路」開始往下坡逛；首爾巷弄導航請優先使用 Naver Map。",
+      roads: [
+        { d: "M 20 66 L 660 66", label: "梨泰院路 이태원로（高點主幹道）", lx: 220, ly: 30 },
+        { d: "M 20 198 L 660 198", label: "大使館路 대사관로（低點平路）", lx: 340, ly: 222 },
+        { d: "M 210 66 L 370 198", label: "", lx: 0, ly: 0 }
+      ],
+      landmarks: [
+        { x: 652, y: 26, text: "↓ 梨泰院路54街（下坡順逛）", anchor: "end" },
+        { x: 30, y: 222, text: "🚕 計程車下車點", anchor: "start" }
+      ],
+      stops: [
+        {
+          id: "h1", badge: "1", short: "Nonfiction/Marithé", x: 102, y: 88, scheduled: false,
+          title: "Nonfiction ＆ Marithé", tag: "香氛＋潮牌",
+          addr: "서울 용산구 이태원로 242 / 229",
+          desc: "從高點輕鬆開逛：質感木質調香氛＋草寫 Logo 大學T／毛帽。",
+          next: "下坡 3 分 → Rockfish",
+          labelPos: [108, 120], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=Nonfiction%20Hannam%20Seoul",
+          nmap: "https://map.naver.com/p/search/%EB%85%BC%ED%94%BD%EC%85%98%20%ED%95%9C%EB%82%A8"
+        },
+        {
+          id: "h2", badge: "2", short: "Rockfish", x: 204, y: 126, scheduled: false,
+          title: "Rockfish Weatherwear", tag: "瑪麗珍／雪靴",
+          addr: "서울 용산구 이태원로54길 58-26",
+          desc: "1–3 樓超好買，冬天推薦羊毛保暖靴與緞帶瑪麗珍鞋。",
+          next: "隔壁 1 分 → Mardi",
+          labelPos: [204, 156], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=Rockfish%20Weatherwear%20Hannam",
+          nmap: "https://map.naver.com/p/search/%EB%9D%BD%ED%94%BC%EC%89%AC%EC%9B%A8%EB%8D%94%EC%9B%A8%EC%96%B4%20%ED%95%9C%EB%82%A8"
+        },
+        {
+          id: "h3", badge: "3", short: "Mardi", x: 288, y: 88, scheduled: false,
+          title: "Mardi Mercredi 旗艦", tag: "小雛菊代表",
+          addr: "서울 용산구 이태원로54길 58",
+          desc: "經典小雛菊衛衣、針織與童裝，款式最齊全。",
+          next: "步行 3 分 → Depound",
+          labelPos: [288, 60], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=Mardi%20Mercredi%20Hannam%20Flagship",
+          nmap: "https://map.naver.com/p/search/%EB%A7%88%EB%A5%B4%EB%94%94%EB%A9%94%ED%81%AC%EB%A5%B4%EB%94%94%20%ED%95%9C%EB%82%A8"
+        },
+        {
+          id: "h4", badge: "★", short: "Depound", x: 362, y: 152, scheduled: true,
+          title: "Depound 漢南展間", tag: "15:00 必逛",
+          addr: "서울 용산구 대사관로5길 14",
+          desc: "法式簡約美學！必看泰迪熊雙面包、麂皮包與小羊吊飾。",
+          next: "步行 3 分 → Emis",
+          labelPos: [362, 180], anchor: "middle",
+          gmap: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM",
+          nmap: "https://map.naver.com/p/search/%EB%93%9C%ED%8C%8C%EC%9A%B4%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%87%BC%EB%A3%B8"
+        },
+        {
+          id: "h5", badge: "5", short: "Emis", x: 458, y: 174, scheduled: false,
+          title: "Emis 漢南旗艦", tag: "老帽／印花包",
+          addr: "서울 용산구 대사관로 36",
+          desc: "韓星私服愛牌，棒球帽色系超多、尼龍包輕巧好裝。",
+          next: "步行 3 分 → AUFGLET",
+          labelPos: [458, 146], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=Emis%20Hannam%20Flagship%20Store",
+          nmap: "https://map.naver.com/p/search/%EC%9D%B4%EB%AF%B8%EC%8A%A4%20%ED%95%9C%EB%82%A8"
+        },
+        {
+          id: "h6", badge: "★", short: "AUFGLET", x: 528, y: 112, scheduled: true,
+          title: "AUFGLET 漢南店", tag: "16:00 必吃",
+          addr: "서울 용산구 이태원로54가길 20",
+          desc: "可朗芙始祖！點香草冰淇淋可朗芙歇腳補充體力。",
+          next: "16:45 步行 6 分 → 漢江鎮站",
+          labelPos: [528, 142], anchor: "middle",
+          gmap: "https://www.google.com/maps/search/?api=1&query=AUFGLET%20Hannam%2020%20Itaewon-ro%2054ga-gil%20Yongsan-gu%20Seoul",
+          nmap: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8"
+        },
+        {
+          id: "h7", badge: "終", short: "漢江鎮站", x: 612, y: 66, scheduled: true,
+          title: "漢江鎮站 → 金豬食堂", tag: "16:45 搭地鐵",
+          addr: "6號線 한강진역 → 약수역 (2站)",
+          desc: "搭 6 號線僅 2 站到藥水站，預計 17:00 抽金豬食堂號碼牌！",
+          next: "抵達 Day 3 晚餐",
+          labelPos: [612, 96], anchor: "middle",
+          gmap: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFRmIDRGjfDUR2nv7h8qMx2Y",
+          nmap: "https://map.naver.com/p/search/%EA%B8%88%EB%8F%BC%EC%A7%80%EC%8B%9D%EB%8B%B9"
+        }
+      ]
+    }
+  }
 };
