@@ -99,7 +99,8 @@
     route: "🧭",
     book: "🍽️",
     ticket: "🎟️",
-    ig: "📷"
+    ig: "📷",
+    yt: "▶️"
   };
 
   /* ---------- Utilities ---------- */
@@ -1096,6 +1097,7 @@
             </div>
           </div>
           <div class="chip-row" style="margin:0;">
+            ${selected.yt ? `<a class="chip-link type-yt" href="${esc(selected.yt)}" target="_blank" rel="noopener">▶️ YouTube ↗</a>` : ""}
             <a class="chip-link type-nmap" href="${esc(selected.nmap)}" target="_blank" rel="noopener">🟢 Naver Map ↗</a>
             <a class="chip-link type-gmap" href="${esc(selected.gmap)}" target="_blank" rel="noopener">📍 Google Map ↗</a>
           </div>

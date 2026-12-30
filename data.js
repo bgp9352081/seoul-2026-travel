@@ -244,7 +244,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E6%98%8E%E6%B4%9E+%E6%A8%82%E5%A4%A9%E7%99%BE%E8%B2%A8+%E8%81%96%E8%AA%95%E6%9D%91", type: "yt" }
           ]
         },
         {
@@ -263,7 +264,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJGXh8WPGifDURZOTN-wc3Tdc", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/신세계백화점%20본점", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/신세계백화점%20본점", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E6%98%8E%E6%B4%9E+%E6%96%B0%E4%B8%96%E7%95%8C%E7%99%BE%E8%B2%A8+%E8%81%96%E8%AA%95%E7%87%88%E5%85%89%E7%A7%80", type: "yt" }
           ]
         },
         {
@@ -282,7 +284,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJuUKJVACjfDURnW1f6CkorhQ", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동7길%2021", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/서울%20중구%20명동7길%2021", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E9%A6%96%E7%88%BE+%E7%8E%8B%E5%A6%83%E5%AE%B6+%E7%83%A4%E8%82%89", type: "yt" }
           ]
         },
         {
@@ -302,7 +305,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ91oV-fGifDURtBoizcsB2Hc", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데백화점%20본점", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E6%98%8E%E6%B4%9E+%E6%A8%82%E5%A4%A9+%E8%B7%A8%E5%B9%B4+%E7%85%99%E7%81%AB", type: "yt" }
           ]
         }
       ],
@@ -316,7 +320,8 @@ window.TRAVEL_DATA = {
           detail: "想聽樂團現場演唱與大螢幕倒數首選",
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrUQcQuuifDUR-IWAEQylVek", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E5%85%89%E5%8C%96%E9%96%80+%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86", type: "yt" }
           ]
         },
         {
@@ -362,7 +367,8 @@ window.TRAVEL_DATA = {
           links: [
             { label: "CatchTable", url: "https://www.catchtable.net/shop/artistbakery", type: "book" },
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJp1npFq-jfDURtn6eZYt-FZY", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/아티스트베이커리%20안국", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/아티스트베이커리%20안국", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=Artist+Bakery+%E5%AE%89%E5%9C%8B+%E9%B9%BD%E9%BA%B5%E5%8C%85", type: "yt" }
           ]
         },
         {
@@ -382,7 +388,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJod7tSseifDUR9hXHLFNGMIs", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/경복궁", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/경복궁", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E6%99%AF%E7%A6%8F%E5%AE%AE+%E5%AE%88%E9%96%80%E5%B0%87%E6%8F%9B%E5%B4%97+4K", type: "yt" }
           ]
         },
         {
@@ -420,7 +427,8 @@ window.TRAVEL_DATA = {
             { label: "COEX Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJu5Gg2hWkfDURl7NN7FpFnis", type: "gmap" },
             { label: "COEX Naver Map", url: "https://map.naver.com/p/search/별마당도서관", type: "nmap" },
             { label: "Parnas Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJUaViwBqkfDURCliWomwg4-E", type: "gmap" },
-            { label: "Parnas Naver Map", url: "https://map.naver.com/p/search/그랜드%20인터컨티넨탈%20서울%20파르나스", type: "nmap" }
+            { label: "Parnas Naver Map", url: "https://map.naver.com/p/search/그랜드%20인터컨티넨탈%20서울%20파르나스", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=COEX+%E6%98%9F%E7%A9%BA%E5%9C%96%E6%9B%B8%E9%A4%A8+%E8%81%96%E8%AA%95", type: "yt" }
           ]
         },
         {
@@ -440,7 +448,8 @@ window.TRAVEL_DATA = {
           links: [
             { label: "Klook 刷退票（12/29 前）", url: "https://www.klook.com/zh-TW/activity/240028-2026-lotte-town-christmas-market-general-admission-ticket/", type: "ticket" },
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJW2ZfkQqlfDUR4vz9Xs0Q66s", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데월드타워", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/롯데월드타워", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E8%A0%B6%E5%AE%A4+%E6%A8%82%E5%A4%A9%E5%A1%94+%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86", type: "yt" }
           ]
         },
         {
@@ -459,7 +468,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJV8ZYKeKlfDURoxthzXl4rvY", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20잠실새내점", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/맛찬들왕소금구이%20잠실새내점", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E9%A6%96%E7%88%BE+%E5%91%B3%E8%B4%8A%E7%8E%8B%E9%B9%BD%E7%83%A4%E8%82%89", type: "yt" }
           ]
         }
       ],
@@ -473,7 +483,8 @@ window.TRAVEL_DATA = {
           detail: "地址：首爾江南區島山大路46街11 1樓（新堂洞名店「산지」二號店）。招牌飽滿醬蟹、花蟹拌菜與烤年糕餅，吃完往 COEX 搭計程車約 10 分鐘超順路；⚠️ 預約平台標註國定假日（공휴일）可能休店，1/1 務必先查 Naver Map 或致電 0507-1371-7778 確認再前往。",
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C46%EA%B8%B8%2011%20%EC%82%B0%EC%B4%88", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%EB%8F%84%EC%82%B0%EB%8C%80%EB%A1%9C+%EC%82%B0%EC%B4%88+%EA%B0%84%EC%9E%A5%EA%B2%8C%EC%9E%A5", type: "yt" }
           ]
         },
         {
@@ -486,7 +497,8 @@ window.TRAVEL_DATA = {
           links: [
             { label: "官方 IG", url: "https://www.instagram.com/myeonseoul", type: "ig" },
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJOY1bNEqjfDUR8pHYAdJ029M", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/면서울", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/면서울", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E9%A6%96%E7%88%BE+%E9%BA%B5%E9%A6%96%E7%88%BE+%EB%A9%B4%EC%84%9C%EC%9A%B8", type: "yt" }
           ]
         },
         {
@@ -512,7 +524,8 @@ window.TRAVEL_DATA = {
           detail: "出站即見橘紅帳篷街。必吃熱魚板湯、辣炒年糕與無骨雞爪；部分攤位只收現金，請備妥韓元現鈔。",
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJhxkAv92ifDURoaOgcs0FziQ", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E9%90%98%E8%B7%AF%E4%B8%89%E8%A1%97+%E5%B8%83%E5%B8%B3%E9%A6%AC%E8%BB%8A", type: "yt" }
           ]
         }
       ]
@@ -546,7 +559,8 @@ window.TRAVEL_DATA = {
           links: [
             { label: "CatchTable", url: "https://www.catchtable.net/shop/ndminari_seongsu", type: "book" },
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJxft0BAClfDURKXff2Q8CBWU", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/능동미나리%20성수점", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/능동미나리%20성수점", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E8%81%96%E6%B0%B4+%E9%99%B5%E6%B4%9E%E6%B0%B4%E8%8A%B9%E8%8F%9C", type: "yt" }
           ]
         },
         {
@@ -565,7 +579,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJgQD8o5OkfDUR6b0_C5FwjNk", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/성수동%20연무장길", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/성수동%20연무장길", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E8%81%96%E6%B0%B4%E6%B4%9E+%E9%80%9B%E8%A1%97+Stand+Oil+fwee+Tamburins", type: "yt" }
           ]
         },
         {
@@ -584,7 +599,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=HAUS%20NOWHERE%20Seoul%20433%20Ttukseom-ro%20Seongdong-gu", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=HAUS+NOWHERE+%E8%81%96%E6%B0%B4+Seoul", type: "yt" }
           ]
         },
         {
@@ -603,7 +619,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/드파운드%20한남%20쇼룸", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/드파운드%20한남%20쇼룸", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E6%BC%A2%E5%8D%97%E6%B4%9E+%E9%80%9B%E8%A1%97+Depound+Mardi+Emis+Rockfish", type: "yt" }
           ]
         },
         {
@@ -623,7 +640,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/search/?api=1&query=AUFGLET%20Hannam%2020%20Itaewon-ro%2054ga-gil%20Yongsan-gu%20Seoul", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=AUFGLET+%E6%BC%A2%E5%8D%97+%E5%8F%AF%E6%9C%97%E8%8A%99", type: "yt" }
           ]
         },
         {
@@ -643,7 +661,8 @@ window.TRAVEL_DATA = {
           links: [
             { label: "CatchTable", url: "https://www.catchtable.net/shop/Goldpig", type: "book" },
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFRmIDRGjfDUR2nv7h8qMx2Y", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/금돼지식당", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/금돼지식당", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E9%A6%96%E7%88%BE+%E9%87%91%E8%B1%AC%E9%A3%9F%E5%A0%82", type: "yt" }
           ]
         },
         {
@@ -662,7 +681,8 @@ window.TRAVEL_DATA = {
           ],
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJrUQcQuuifDUR-IWAEQylVek", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/광화문광장", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E5%85%89%E5%8C%96%E9%96%80+%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86", type: "yt" }
           ]
         }
       ],
@@ -689,7 +709,8 @@ window.TRAVEL_DATA = {
           detail: "由光化門逛完搭地鐵 5 號線 1 站至「鐘路三街站」即達。最後一夜宵夜微醺，記得備妥韓元現鈔。",
           links: [
             { label: "Google Map", url: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJhxkAv92ifDURoaOgcs0FziQ", type: "gmap" },
-            { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" }
+            { label: "Naver Map", url: "https://map.naver.com/p/search/종로3가%20포장마차거리", type: "nmap" },
+            { label: "YouTube", url: "https://www.youtube.com/results?search_query=%E9%90%98%E8%B7%AF%E4%B8%89%E8%A1%97+%E5%B8%83%E5%B8%B3%E9%A6%AC%E8%BB%8A", type: "yt" }
           ]
         }
       ]
@@ -1420,7 +1441,8 @@ window.TRAVEL_DATA = {
           next: "步行 2 分 → Olive Young N",
           labelPos: [565, 62], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8%2042",
-          nmap: "https://map.naver.com/p/search/%EB%8A%A5%EB%8F%99%EB%AF%B8%EB%82%98%EB%A6%AC%20%EC%84%B1%EC%88%98%EC%A0%90"
+          nmap: "https://map.naver.com/p/search/%EB%8A%A5%EB%8F%99%EB%AF%B8%EB%82%98%EB%A6%AC%20%EC%84%B1%EC%88%98%EC%A0%90",
+          yt: "https://www.youtube.com/results?search_query=%E8%81%96%E6%B0%B4+%E9%99%B5%E6%B4%9E%E6%B0%B4%E8%8A%B9%E8%8F%9C"
         },
         {
           id: "s1", badge: "1", short: "Olive Young N", x: 495, y: 152, scheduled: false,
@@ -1430,7 +1452,8 @@ window.TRAVEL_DATA = {
           next: "步行 3 分 → Stand Oil",
           labelPos: [495, 180], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81N%20%EC%84%B1%EC%88%98",
-          nmap: "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81N%20%EC%84%B1%EC%88%98"
+          nmap: "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81N%20%EC%84%B1%EC%88%98",
+          yt: "https://www.youtube.com/results?search_query=Olive+Young+N+%E8%81%96%E6%B0%B4+%E5%BF%85%E8%B2%B7"
         },
         {
           id: "s2", badge: "2", short: "Stand Oil", x: 432, y: 84, scheduled: false,
@@ -1440,7 +1463,8 @@ window.TRAVEL_DATA = {
           next: "步行 3 分 → fwee Agit",
           labelPos: [432, 58], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=Stand%20Oil%20Seongsu%20Seoul",
-          nmap: "https://map.naver.com/p/search/%EC%8A%A4%ED%83%A0%EB%93%9C%EC%98%A4%EC%9D%BC%20%EC%84%B1%EC%88%98"
+          nmap: "https://map.naver.com/p/search/%EC%8A%A4%ED%83%A0%EB%93%9C%EC%98%A4%EC%9D%BC%20%EC%84%B1%EC%88%98",
+          yt: "https://www.youtube.com/results?search_query=Stand+Oil+%E8%81%96%E6%B0%B4"
         },
         {
           id: "s3", badge: "3", short: "fwee Agit", x: 352, y: 158, scheduled: false,
@@ -1450,7 +1474,8 @@ window.TRAVEL_DATA = {
           next: "步行 3 分 → Point of View",
           labelPos: [352, 186], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=fwee%20Agit%20Seongsu",
-          nmap: "https://map.naver.com/p/search/%ED%93%8C%20%EC%95%84%EC%A7%80%ED%8A%B8%20%EC%84%B1%EC%88%98"
+          nmap: "https://map.naver.com/p/search/%ED%93%8C%20%EC%95%84%EC%A7%80%ED%8A%B8%20%EC%84%B1%EC%88%98",
+          yt: "https://www.youtube.com/results?search_query=fwee+Agit+%E8%81%96%E6%B0%B4"
         },
         {
           id: "s4", badge: "4", short: "Point of View", x: 274, y: 88, scheduled: false,
@@ -1460,7 +1485,8 @@ window.TRAVEL_DATA = {
           next: "步行 4 分 → TAMBURINS",
           labelPos: [274, 62], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=Point%20of%20View%20Seongsu%20Seoul",
-          nmap: "https://map.naver.com/p/search/%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%98%A4%EB%B8%8C%EB%B7%B0%20%EC%84%B1%EC%88%98"
+          nmap: "https://map.naver.com/p/search/%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%98%A4%EB%B8%8C%EB%B7%B0%20%EC%84%B1%EC%88%98",
+          yt: "https://www.youtube.com/results?search_query=Point+of+View+%E8%81%96%E6%B0%B4"
         },
         {
           id: "s5", badge: "5", short: "TAMBURINS", x: 194, y: 146, scheduled: false,
@@ -1470,7 +1496,8 @@ window.TRAVEL_DATA = {
           next: "步行 10 分 → HAUS NOWHERE",
           labelPos: [194, 174], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=TAMBURINS%20Seongsu%20Flagship",
-          nmap: "https://map.naver.com/p/search/%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%EC%84%B1%EC%88%98"
+          nmap: "https://map.naver.com/p/search/%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%EC%84%B1%EC%88%98",
+          yt: "https://www.youtube.com/results?search_query=TAMBURINS+%E8%81%96%E6%B0%B4"
         },
         {
           id: "s6", badge: "★", short: "HAUS NOWHERE", x: 88, y: 162, scheduled: true,
@@ -1480,7 +1507,8 @@ window.TRAVEL_DATA = {
           next: "14:30 🚕 計程車 15 分 → 漢南洞",
           labelPos: [98, 138], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=HAUS%20NOWHERE%20Seoul%20433%20Ttukseom-ro%20Seongdong-gu",
-          nmap: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4"
+          nmap: "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EB%9A%9D%EC%84%AC%EB%A1%9C%20433%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%85%B8%EC%9B%A8%EC%96%B4",
+          yt: "https://www.youtube.com/results?search_query=HAUS+NOWHERE+%E8%81%96%E6%B0%B4+Seoul"
         }
       ]
     },
@@ -1507,7 +1535,8 @@ window.TRAVEL_DATA = {
           next: "下坡 3 分 → Rockfish",
           labelPos: [108, 120], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=Nonfiction%20Hannam%20Seoul",
-          nmap: "https://map.naver.com/p/search/%EB%85%BC%ED%94%BD%EC%85%98%20%ED%95%9C%EB%82%A8"
+          nmap: "https://map.naver.com/p/search/%EB%85%BC%ED%94%BD%EC%85%98%20%ED%95%9C%EB%82%A8",
+          yt: "https://www.youtube.com/results?search_query=Nonfiction+Marithe+%E6%BC%A2%E5%8D%97"
         },
         {
           id: "h2", badge: "2", short: "Rockfish", x: 204, y: 126, scheduled: false,
@@ -1517,7 +1546,8 @@ window.TRAVEL_DATA = {
           next: "隔壁 1 分 → Mardi",
           labelPos: [204, 156], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=Rockfish%20Weatherwear%20Hannam",
-          nmap: "https://map.naver.com/p/search/%EB%9D%BD%ED%94%BC%EC%89%AC%EC%9B%A8%EB%8D%94%EC%9B%A8%EC%96%B4%20%ED%95%9C%EB%82%A8"
+          nmap: "https://map.naver.com/p/search/%EB%9D%BD%ED%94%BC%EC%89%AC%EC%9B%A8%EB%8D%94%EC%9B%A8%EC%96%B4%20%ED%95%9C%EB%82%A8",
+          yt: "https://www.youtube.com/results?search_query=Rockfish+Weatherwear+%E6%BC%A2%E5%8D%97"
         },
         {
           id: "h3", badge: "3", short: "Mardi", x: 288, y: 88, scheduled: false,
@@ -1527,7 +1557,8 @@ window.TRAVEL_DATA = {
           next: "步行 3 分 → Depound",
           labelPos: [288, 60], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=Mardi%20Mercredi%20Hannam%20Flagship",
-          nmap: "https://map.naver.com/p/search/%EB%A7%88%EB%A5%B4%EB%94%94%EB%A9%94%ED%81%AC%EB%A5%B4%EB%94%94%20%ED%95%9C%EB%82%A8"
+          nmap: "https://map.naver.com/p/search/%EB%A7%88%EB%A5%B4%EB%94%94%EB%A9%94%ED%81%AC%EB%A5%B4%EB%94%94%20%ED%95%9C%EB%82%A8",
+          yt: "https://www.youtube.com/results?search_query=Mardi+Mercredi+%E6%BC%A2%E5%8D%97"
         },
         {
           id: "h4", badge: "★", short: "Depound", x: 362, y: 152, scheduled: true,
@@ -1537,7 +1568,8 @@ window.TRAVEL_DATA = {
           next: "步行 3 分 → Emis",
           labelPos: [362, 180], anchor: "middle",
           gmap: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJdedAJwCjfDURzc9HcCK30GM",
-          nmap: "https://map.naver.com/p/search/%EB%93%9C%ED%8C%8C%EC%9A%B4%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%87%BC%EB%A3%B8"
+          nmap: "https://map.naver.com/p/search/%EB%93%9C%ED%8C%8C%EC%9A%B4%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%87%BC%EB%A3%B8",
+          yt: "https://www.youtube.com/results?search_query=Depound+%E6%BC%A2%E5%8D%97"
         },
         {
           id: "h5", badge: "5", short: "Emis", x: 458, y: 174, scheduled: false,
@@ -1547,7 +1579,8 @@ window.TRAVEL_DATA = {
           next: "步行 3 分 → AUFGLET",
           labelPos: [458, 146], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=Emis%20Hannam%20Flagship%20Store",
-          nmap: "https://map.naver.com/p/search/%EC%9D%B4%EB%AF%B8%EC%8A%A4%20%ED%95%9C%EB%82%A8"
+          nmap: "https://map.naver.com/p/search/%EC%9D%B4%EB%AF%B8%EC%8A%A4%20%ED%95%9C%EB%82%A8",
+          yt: "https://www.youtube.com/results?search_query=Emis+%E6%BC%A2%E5%8D%97"
         },
         {
           id: "h6", badge: "★", short: "AUFGLET", x: 528, y: 112, scheduled: true,
@@ -1557,7 +1590,8 @@ window.TRAVEL_DATA = {
           next: "16:45 步行 6 分 → 漢江鎮站",
           labelPos: [528, 142], anchor: "middle",
           gmap: "https://www.google.com/maps/search/?api=1&query=AUFGLET%20Hannam%2020%20Itaewon-ro%2054ga-gil%20Yongsan-gu%20Seoul",
-          nmap: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8"
+          nmap: "https://map.naver.com/p/search/%EC%95%84%EC%9A%B0%ED%94%84%EA%B8%80%EB%A0%9B%20%ED%95%9C%EB%82%A8",
+          yt: "https://www.youtube.com/results?search_query=AUFGLET+%E6%BC%A2%E5%8D%97+%E5%8F%AF%E6%9C%97%E8%8A%99"
         },
         {
           id: "h7", badge: "終", short: "漢江鎮站", x: 612, y: 66, scheduled: true,
@@ -1567,7 +1601,8 @@ window.TRAVEL_DATA = {
           next: "抵達 Day 3 晚餐",
           labelPos: [612, 96], anchor: "middle",
           gmap: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJFRmIDRGjfDUR2nv7h8qMx2Y",
-          nmap: "https://map.naver.com/p/search/%EA%B8%88%EB%8F%BC%EC%A7%80%EC%8B%9D%EB%8B%B9"
+          nmap: "https://map.naver.com/p/search/%EA%B8%88%EB%8F%BC%EC%A7%80%EC%8B%9D%EB%8B%B9",
+          yt: "https://www.youtube.com/results?search_query=%E9%A6%96%E7%88%BE+%E9%87%91%E8%B1%AC%E9%A3%9F%E5%A0%82"
         }
       ]
     }

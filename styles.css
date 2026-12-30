@@ -590,6 +590,8 @@ main, .tab-panel {
   text-decoration: none;
 }
 .chip-link.type-nmap { border-color: #3D9970; color: #2D6F51; background: #ECF7F1; }
+.chip-link.type-yt { border-color: #C4302B; color: #A62622; background: #FDECEC; }
+.chip-link.type-yt:hover { border-color: #A62622; background: #FAD4D4; color: #8A1C19; }
 .chip-link.type-book, .chip-link.type-ticket { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
 
 .badge {
